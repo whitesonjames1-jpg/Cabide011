@@ -1,0 +1,221 @@
+{
+ "p-nike-camiseta-dri-fit-branca": {
+  "nome": "Camiseta Dri-FIT branca",
+  "marca": "Nike",
+  "cheio": 4999,
+  "avista": 3999,
+  "tamanhos": [
+   "P",
+   "M",
+   "G",
+   "GG"
+  ]
+ },
+ "p-nike-camiseta-dri-fit-azul-marinho": {
+  "nome": "Camiseta Dri-FIT azul-marinho",
+  "marca": "Nike",
+  "cheio": 4999,
+  "avista": 3999,
+  "tamanhos": [
+   "P",
+   "M",
+   "G",
+   "GG"
+  ]
+ },
+ "p-nike-camiseta-dri-fit-preta": {
+  "nome": "Camiseta Dri-FIT preta",
+  "marca": "Nike",
+  "cheio": 4999,
+  "avista": 3999,
+  "tamanhos": [
+   "P",
+   "M",
+   "G",
+   "GG"
+  ]
+ },
+ "p-nike-camiseta-just-do-it-branca": {
+  "nome": "Camiseta Just Do It branca",
+  "marca": "Nike",
+  "cheio": 4999,
+  "avista": 3999,
+  "tamanhos": [
+   "P",
+   "M",
+   "G",
+   "GG"
+  ]
+ },
+ "p-jogador-calca-jogador-destroyed-com-respingos": {
+  "nome": "Calça Jogador destroyed com respingos",
+  "marca": "Jogador",
+  "cheio": 7499,
+  "avista": 5999,
+  "tamanhos": [
+   "38",
+   "40",
+   "42",
+   "44",
+   "46"
+  ]
+ },
+ "p-jogador-calca-jogador-preta-lisa": {
+  "nome": "Calça Jogador preta lisa",
+  "marca": "Jogador",
+  "cheio": 7499,
+  "avista": 5999,
+  "tamanhos": [
+   "38",
+   "40",
+   "42",
+   "44",
+   "46"
+  ]
+ },
+ "p-jogador-calca-jogador-preta-com-detalhes-azuis": {
+  "nome": "Calça Jogador preta com detalhes azuis",
+  "marca": "Jogador",
+  "cheio": 7499,
+  "avista": 5999,
+  "tamanhos": [
+   "38",
+   "40",
+   "42",
+   "44",
+   "46"
+  ]
+ },
+ "p-zara-camiseta-basica-preta": {
+  "nome": "Camiseta básica preta",
+  "marca": "Zara",
+  "cheio": 4999,
+  "avista": 3999,
+  "tamanhos": [
+   "P",
+   "M",
+   "G",
+   "GG"
+  ]
+ },
+ "p-zara-camiseta-basica-branca": {
+  "nome": "Camiseta básica branca",
+  "marca": "Zara",
+  "cheio": 4999,
+  "avista": 3999,
+  "tamanhos": [
+   "P",
+   "M",
+   "G",
+   "GG"
+  ]
+ },
+ "p-zara-jaqueta-bomber-preta": {
+  "nome": "Jaqueta bomber preta",
+  "marca": "Zara",
+  "cheio": 8749,
+  "avista": 6999,
+  "tamanhos": [
+   "P",
+   "M",
+   "G",
+   "GG"
+  ]
+ },
+ "p-tommy-hilfiger-jaqueta-azul-marinho": {
+  "nome": "Jaqueta azul-marinho",
+  "marca": "Tommy Hilfiger",
+  "cheio": 8749,
+  "avista": 6999,
+  "tamanhos": [
+   "P",
+   "M",
+   "G",
+   "GG"
+  ]
+ },
+ "p-tommy-hilfiger-jaqueta-preta": {
+  "nome": "Jaqueta preta",
+  "marca": "Tommy Hilfiger",
+  "cheio": 8749,
+  "avista": 6999,
+  "tamanhos": [
+   "P",
+   "M",
+   "G",
+   "GG"
+  ]
+ },
+ "p-lacoste-bone-lacoste-branco": {
+  "nome": "Boné Lacoste branco",
+  "marca": "Lacoste",
+  "cheio": 4999,
+  "avista": 3999,
+  "tamanhos": [
+   "Único"
+  ]
+ },
+ "p-lacoste-bone-lacoste-preto": {
+  "nome": "Boné Lacoste preto",
+  "marca": "Lacoste",
+  "cheio": 4999,
+  "avista": 3999,
+  "tamanhos": [
+   "Único"
+  ]
+ },
+ "p-lacoste-bone-lacoste-azul-marinho": {
+  "nome": "Boné Lacoste azul-marinho",
+  "marca": "Lacoste",
+  "cheio": 4999,
+  "avista": 3999,
+  "tamanhos": [
+   "Único"
+  ]
+ },
+ "p-lacoste-bone-lacoste-edicao-limitada-branco": {
+  "nome": "Boné Lacoste edição limitada branco",
+  "marca": "Lacoste",
+  "cheio": 4999,
+  "avista": 3999,
+  "tamanhos": [
+   "Único"
+  ]
+ },
+ "p-armani-exchange-bone-a|x-preto": {
+  "nome": "Boné A|X preto",
+  "marca": "Armani Exchange",
+  "cheio": 4999,
+  "avista": 3999,
+  "tamanhos": [
+   "Único"
+  ]
+ },
+ "p-hugo-boss-bone-boss-preto": {
+  "nome": "Boné BOSS preto",
+  "marca": "Hugo Boss",
+  "cheio": 4999,
+  "avista": 3999,
+  "tamanhos": [
+   "Único"
+  ]
+ },
+ "p-tommy-hilfiger-bone-tommy-hilfiger-bandeira-branco": {
+  "nome": "Boné Tommy Hilfiger bandeira branco",
+  "marca": "Tommy Hilfiger",
+  "cheio": 4999,
+  "avista": 3999,
+  "tamanhos": [
+   "Único"
+  ]
+ },
+ "p-tommy-hilfiger-bone-tommy-hilfiger-th-branco-e-azul-marinho": {
+  "nome": "Boné Tommy Hilfiger TH branco e azul-marinho",
+  "marca": "Tommy Hilfiger",
+  "cheio": 4999,
+  "avista": 3999,
+  "tamanhos": [
+   "Único"
+  ]
+ }
+}
