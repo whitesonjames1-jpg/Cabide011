@@ -1,7 +1,0 @@
-{
-  "name": "cabide011",
-  "private": true,
-  "engines": { "node": ">=20" },
-  "scripts": { "catalogo": "node scripts/gerar-catalogo.js" },
-  "devDependencies": { "jsdom": "^24.1.0" }
-}
