@@ -140,12 +140,85 @@ header>div{justify-content:flex-end}#menu{order:-1;margin-right:auto}
 #cat .p.calcado .thumbs{grid-template-columns:repeat(3,1fr)}
 #cat .thumbs button{padding:2px;border-radius:7px;min-width:0;background:#1a1a1a;overflow:hidden}#cat .thumbs button[aria-pressed=true]{border-color:white}#cat .thumbs img{display:block;aspect-ratio:1;object-fit:contain;background:#fff}
 
+
+/* Promoções e vitrine — identidade esportiva Cabide 011 */
+#home>.promo-feature,#home>.shoe-showcase,#home>.other-deals{animation:none!important;background:#101510;border:1px solid #35432c;border-radius:23px;color:#fff;overflow:hidden}
+.promo-feature{padding:clamp(16px,4vw,30px);position:relative}
+.promo-hero{display:grid;grid-template-columns:1.08fr .92fr;gap:18px;align-items:center}
+.promo-copy h1{font-size:clamp(2.2rem,6.3vw,5.4rem);line-height:.94;letter-spacing:-.045em;margin:0 0 12px;font-stretch:80%;font-weight:900}
+.promo-copy h1 em{font-style:normal;color:#c7fe45}
+.promo-copy p{font-size:clamp(.92rem,2vw,1.12rem);max-width:35ch;margin:0 0 16px;color:#d4dfd3}
+.promo-copy .promo-rate{display:flex;align-items:center;gap:10px;margin:10px 0 16px;line-height:1.1}
+.promo-rate b{color:#c7fe45;font-size:clamp(2.7rem,8vw,5.5rem);letter-spacing:-.08em;line-height:.9;font-stretch:100%;font-weight:900}
+.promo-rate span{max-width:15ch;font-weight:700;font-size:clamp(.85rem,2vw,1.1rem)}
+.promo-feature button,.other-deals button,.shoe-showcase button{border-radius:12px;min-height:44px}
+.promo-feature .go,.other-deals .go,.bundle-builder .go{color:#151b0b;background:#c7fe45;border:1px solid #c7fe45;font-size:1rem;font-weight:900;padding:13px 16px}
+.promo-feature button:focus-visible,.other-deals button:focus-visible,.shoe-showcase button:focus-visible,.bundle-builder select:focus-visible{outline:2px solid #c7fe45;outline-offset:3px}
+.promo-collage{position:relative;min-height:230px;border:1px solid #4c6040;background:radial-gradient(ellipse at 70% 62%,#486029,#121811 78%);border-radius:18px;padding:16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-content:center}
+.promo-collage img{width:100%;height:100%;object-fit:contain;border-radius:10px;background:#f4f4f4;display:block}
+.promo-collage .promo-mini{height:clamp(76px,14vw,142px);overflow:hidden}
+.promo-collage .promo-shoe{grid-column:1/-1;background:#eef0ec;border-radius:12px;height:clamp(86px,14vw,150px);position:relative}
+.promo-collage .promo-shoe span{position:absolute;bottom:7px;right:7px;border-radius:8px;padding:5px 9px;background:#c7fe45;color:#151b0b;font-weight:900}
+.bundle-builder{margin-top:20px;border-top:1px solid #45523e;padding-top:18px}
+.bundle-builder h2{font-size:1.5rem;margin:0 0 8px;letter-spacing:-.04em}
+.bundle-builder p{margin:6px 0;color:#b9c4b6}
+.bundle-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:15px 0}
+.bundle-slot{display:grid;grid-template-columns:68px minmax(0,1fr);gap:10px;align-items:center;background:#171e15;border:1px solid #384534;border-radius:13px;padding:10px}
+.bundle-slot img{width:68px;height:78px;background:#f5f5f5;object-fit:contain;border-radius:8px}
+.bundle-slot .no-photo{display:grid;place-items:center;width:68px;height:78px;background:#273022;border-radius:8px;color:#d0dbcb;font-size:.7rem;text-align:center}
+.bundle-slot label{display:block;font-size:.78rem;color:#c8d3c5;font-weight:700;margin:4px 0}
+.bundle-slot select{width:100%;min-width:0;background:#0d130d;color:#fff;border:1px solid #465943;border-radius:8px;min-height:42px;font-size:.87rem;padding:8px;font-weight:600}
+.bundle-slot .slot-price{display:block;color:#c7fe45;margin-top:5px;font-weight:800}
+.bundle-slot.gift-slot{grid-column:1/-1;border-color:#a6d539;background:#20311b}
+.bundle-totals{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:14px;border-top:1px solid #3d4c36}
+.bundle-totals s{color:#aab6a7;font-size:.9rem}.bundle-totals strong{display:block;color:#c7fe45;font-size:clamp(1.75rem,5vw,2.5rem);line-height:1.1;letter-spacing:-.05em}
+.bundle-totals .go{min-width:185px}
+.bundle-status{color:#c7fe45!important;font-size:.86rem}
+.shoe-showcase{margin:18px 0;padding:17px 0}
+.show-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 16px 12px}
+.show-head h2{font-size:clamp(1.45rem,4vw,2rem);margin:0;letter-spacing:-.04em}
+.show-nav{display:flex;gap:5px}.show-nav button{padding:7px 11px;font-size:.84rem;background:#1b2418;border:1px solid #526447}
+.shoe-rail{display:flex;gap:12px;padding:0 16px 10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;scroll-padding:16px}
+.shoe-card{flex:0 0 clamp(145px,32vw,230px);min-width:0;scroll-snap-align:start;background:#1a2218;border:1px solid #36452f;border-radius:15px;padding:9px;text-align:left;display:flex;flex-direction:column;gap:7px}
+.shoe-card img{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:#f7f7f7;border-radius:9px}
+.shoe-card strong{font-size:.92rem;line-height:1.2;color:#f8fff4}.shoe-card small{color:#b3c0ad}.shoe-card b{color:#c7fe45;font-size:1.05rem}
+.shoe-card .shoe-actions{display:flex;gap:5px;flex-direction:column;margin-top:auto}.shoe-actions button{background:#c7fe45;color:#151b0b;border:0;font-weight:800;padding:8px;font-size:.8rem}.shoe-actions a{color:#fff;font-size:.8rem;text-align:center}
+.other-deals{margin:16px 0;padding:16px}
+.other-deals h2{margin:0 0 12px;font-size:1.7rem;letter-spacing:-.045em}
+.deal-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.deal-card{background:#1b2318;border:1px solid #3e5037;border-radius:16px;padding:15px}
+.deal-card b{display:block;color:#c7fe45;font-size:clamp(1.6rem,4.6vw,2.6rem);letter-spacing:-.06em;line-height:1.1}
+.deal-card h3{font-size:1.1rem;margin:7px 0}.deal-card p{color:#cad5c5;margin:7px 0 12px;font-size:.88rem}.deal-card button{width:100%}
+.bundle-cart{padding:12px;margin:10px 0;border:1px solid #6c943d;border-radius:12px;background:#172316}
+.bundle-cart strong{color:#c7fe45}.bundle-cart label{display:block;font-size:.84rem;margin-top:9px}.bundle-cart select{width:100%;margin:5px 0;background:#0e140e;color:#fff;border:1px solid #4b6240}.bundle-cart button{width:100%;margin-top:7px}.bundle-cart small{color:#cad7c4}
+#cx .it.gift-line{background:#172416;border-radius:9px;padding:9px}.it.gift-line b{color:#c7fe45}
+@media(max-width:560px){.promo-hero{grid-template-columns:1fr;gap:12px}.promo-collage{min-height:0;grid-template-columns:1fr 1fr 1.2fr;padding:8px;gap:5px}.promo-collage .promo-mini,.promo-collage .promo-shoe{height:85px;grid-column:auto}.promo-collage .promo-mini:nth-child(3),.promo-collage .promo-mini:nth-child(4){display:none}.promo-collage .promo-shoe span{font-size:.73rem}.promo-copy .go{width:100%}.bundle-grid{grid-template-columns:1fr}.show-head{flex-wrap:wrap}.deal-card{padding:11px}.bundle-totals .go{width:100%}}
+@media(prefers-reduced-motion:reduce){.shoe-rail{scroll-behavior:auto}}
+
 </style>
 </head>
 <body>
 <header><svg id="gancho" viewBox="0 0 120 60" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M60 24v-4c10-3 8-16-1-16-5 0-8 3-8 7M60 24L8 52h104z"/></svg><span id="nome"></span><div><button id="abrir">Carrinho (0)</button> <button id="menu" aria-label="Categorias">☰</button></div></header>
 <main>
 <section id="home">
+<section class="promo-feature" aria-label="Promoção principal">
+<div class="promo-hero"><div class="promo-copy">
+<h1>4 camisetas.<br><em>1 tênis grátis.</em></h1>
+<div class="promo-rate"><b>40%</b><span>DE DESCONTO NO PIX nas quatro camisetas</span></div>
+<p>Misture Dri-FIT e outras camisetas do catálogo. Escolha cor, tamanho e o tênis de brinde.</p>
+<button class="go" id="montar4" aria-controls="builder-main" aria-expanded="false">Monte seu combo</button>
+</div><div class="promo-collage" id="promoCollage"></div></div>
+<div id="builder-main" class="bundle-builder" hidden></div>
+</section>
+<section class="shoe-showcase" aria-label="Vitrine de tênis">
+<div class="show-head"><h2>Escolha seu tênis</h2><div class="show-nav"><button id="shoePrev" aria-label="Tênis anteriores">‹</button><button id="shoePause" aria-pressed="false">Pausar</button><button id="shoeNext" aria-label="Mais tênis">›</button></div></div>
+<div class="shoe-rail" id="shoeRail" tabindex="0" aria-label="Modelos de tênis"></div>
+</section>
+<section class="other-deals"><h2>Mais combos no Pix</h2><div class="deal-cards">
+<div class="deal-card"><b>30% OFF</b><h3>2 camisetas</h3><p>Escolha dois modelos e tamanhos. Desconto sobre a soma dos preços.</p><button class="go" id="montar2" aria-expanded="false" aria-controls="builder-other">Montar dupla</button></div>
+<div class="deal-card"><b>25% OFF</b><h3>2 tênis</h3><p>Monte sua dupla de tênis com modelos e tamanhos diferentes ou iguais.</p><button class="go" id="montarTenis" aria-expanded="false" aria-controls="builder-other">Escolher tênis</button></div>
+</div><div id="builder-other" class="bundle-builder" hidden></div></section>
+
 <div class="natal"><h2>QUEIMA DE ESTOQUE</h2><p>Especial de Natal</p>
 <svg viewBox="0 0 360 420" role="img" aria-label="Papai Noel com roupa Cabide 011 segurando a placa Queima de Estoque" font-family="Archivo,sans-serif" font-weight="900" text-anchor="middle">
 <defs><linearGradient id="v" x2="1"><stop stop-color="#8e0e16"/><stop offset=".45" stop-color="#e3262f"/><stop offset="1" stop-color="#8e0e16"/></linearGradient>
@@ -174,15 +247,15 @@ header>div{justify-content:flex-end}#menu{order:-1;margin-right:auto}
 .natal h2{color:#ffd21f;font-size:clamp(3rem,17vw,6rem);line-height:.9;font-stretch:62%;margin:0}.natal p{margin:8px 0;font-weight:900}.natal svg{width:100%;max-width:440px}
 .natal::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(#fff 2px,transparent 3px),radial-gradient(#fff 1.5px,transparent 2px);background-size:90px 110px,60px 70px;animation:neve 9s linear infinite;opacity:.6}
 @keyframes neve{to{background-position:0 330px,0 210px}}@media(prefers-reduced-motion:reduce){.natal::after{animation:none}}</style>
-<div class="faixa"><div>20% de desconto no Pix, frete incluído, 20% de desconto no Pix, frete incluído</div></div>
-<div class="off"><b>20% OFF</b><span>pagando no Pix, já aplicado no carrinho</span></div>
+<div class="faixa"><div>20% no Pix nos produtos avulsos • Frete incluído • Combos com até 40% de desconto • 20% no Pix nos avulsos</div></div>
+<div class="off"><b>20% OFF</b><span>em produtos avulsos no Pix, já aplicado no carrinho</span></div>
 <div class="hero" id="slide" aria-live="off"></div><div id="pts"></div>
 <h1 style="margin:28px 0 8px;font-size:2.6rem">Seu próximo visual começa aqui.</h1>
 <p>Nike, Lacoste, Tommy Hilfiger e Zara. Escolha, pague no Pix. Frete já incluído no valor.</p>
 <button class="go grande" id="comprar">Escolher agora</button>
 <h2>Passe pelos modelos</h2><div class="quatro" id="tiles"></div>
 <h2>Como comprar</h2>
-<ol><li>Escolha a peça e o tamanho.</li><li>Informe seus dados e o endereço.</li><li>Pague no Pix com 20% de desconto.</li><li>Envie o comprovante e aguarde nossa confirmação.</li></ol>
+<ol><li>Escolha a peça e o tamanho.</li><li>Informe seus dados e o endereço.</li><li>Pague no Pix: 20% nos itens avulsos ou o desconto indicado no combo.</li><li>Envie o comprovante e aguarde nossa confirmação.</li></ol>
 <h2>Dúvidas frequentes</h2>
 <details><summary><b>Como sei se meu pagamento foi confirmado?</b></summary><p>A confirmação é feita por nós, depois de conferir o valor na conta. Envie o comprovante e guarde-o até receber o pedido.</p></details>
 <details><summary><b>Como faço se já paguei o Pix?</b></summary><p>Se já pagou, não pague novamente. Guarde o comprovante e envie os dados do pedido à loja para conferência.</p></details>
@@ -198,7 +271,7 @@ header>div{justify-content:flex-end}#menu{order:-1;margin-right:auto}
 <section id="cx" hidden>
 <ol class="checkout-progress" aria-label="Etapas da compra"><li id="passo0"><span>1</span>Carrinho</li><li id="passo1"><span>2</span>Seus dados</li><li id="passo2"><span>3</span>Pagamento</li></ol>
 <h2 id="tit" tabindex="-1">Seu carrinho</h2>
-<div id="itens"></div>
+<div id="itens"></div><div id="cartGift" class="bundle-cart" hidden></div>
 <div class="checkout-summary"><small id="resumoItens"></small><b id="total"></b><small id="totalInfo"></small><small>Frete incluído no valor.</small></div>
 <button class="go" id="ir">Continuar para seus dados</button>
 <form id="dados" class="checkout-panel" hidden>
@@ -311,15 +384,84 @@ PRODUTOS.push(["Tênis monograma preto e branco", "Louis Vuitton", "Tênis e chi
 PRODUTOS.push(["Tênis floral branco e azul", "Louis Vuitton", "Tênis e chinelos", 142.9, "38 39 40 41 42",FOTO_CALCADO["lv4.webp"],114.32,[FOTO_CALCADO["lv4.webp"],FOTO_CALCADO["lv5.webp"]],"Louis Vuitton • calçados"]);
 PRODUTOS.push(["Tênis preto com cadarço branco", "Louis Vuitton", "Tênis e chinelos", 134.9, "38 39 40 41 42",FOTO_CALCADO["lv6.webp"],107.92,[FOTO_CALCADO["lv6.webp"],FOTO_CALCADO["lv7.webp"]],"Louis Vuitton • calçados"]);
 PRODUTOS.push(["Chinelo slide preto", "Louis Vuitton", "Tênis e chinelos", 99.9, "38 39 40 41 42",FOTO_CALCADO["lvv.webp"],79.92,[FOTO_CALCADO["lvv.webp"],FOTO_CALCADO["lvvv.webp"]],"Chinelos"]);
-const somaPix=()=>cart.reduce((t,c)=>t+Math.round(PRODUTOS[c.i][6]*100),0)/100;
-const soma=()=>cart.reduce((s,i)=>s+Math.round(PRODUTOS[i.i][3]*100),0)/100;
+
+// Promoções. Os preços são calculados em centavos e os descontos não acumulam.
+const CAMISETAS=PRODUTOS.map((p,i)=>i).filter(i=>/^Camiseta/i.test(PRODUTOS[i][0]));
+const TENIS=PRODUTOS.map((p,i)=>i).filter(i=>PRODUTOS[i][2]===CATS.tenis&&!/^Chinelo/i.test(PRODUTOS[i][0]));
+const DESTAQUES=TENIS.filter(i=>PRODUTOS[i][5]);
+const COMBOS={quatro:{titulo:"4 camisetas + tênis de brinde",qtd:4,tipo:"camiseta",off:40,gift:true},dupla:{titulo:"Dupla de camisetas",qtd:2,tipo:"camiseta",off:30,gift:false},tenis:{titulo:"Dupla de tênis",qtd:2,tipo:"tenis",off:25,gift:false}};
+let comboSeq=0;
+const centavos=i=>Math.round(PRODUTOS[i][3]*100);
+const disponiveis=c=>c.tipo==="tenis"?TENIS:CAMISETAS;
+const tamanhos=i=>PRODUTOS[i][4].split(" ");
+const nomeProduto=i=>PRODUTOS[i][0]+" — "+PRODUTOS[i][1];
+const validaItem=(item,opcoes)=>item&&opcoes.includes(item.i)&&tamanhos(item.i).includes(item.t);
+function descontoCombo(itens,c){return Math.round(itens.reduce((n,it)=>n+centavos(it.i),0)*(100-c.off)/100)}
+function adicionarCombo(tipo,itens,brinde=null){
+ const c=COMBOS[tipo];if(!c||itens.length!==c.qtd||!itens.every(it=>validaItem(it,disponiveis(c)))||(c.gift&&!validaItem(brinde,TENIS)))return false;
+ const grupo="combo-"+(++comboSeq);let base=0,liquido=0;
+ for(const it of itens){base+=centavos(it.i);const novo=Math.round(base*(100-c.off)/100);cart.push({...it,grupo,tipo,cent:novo-liquido});liquido=novo}
+ if(c.gift)cart.push({...brinde,grupo,tipo,brinde:true,cent:0});
+ return true
+}
+const precoItem=c=>c.grupo?c.cent:Math.round(PRODUTOS[c.i][6]*100);
+const somaPix=()=>cart.reduce((n,c)=>n+precoItem(c),0)/100;
+const soma=()=>cart.reduce((n,c)=>n+centavos(c.i),0)/100;
+const camisetasAvulsas=()=>cart.filter(c=>!c.grupo&&CAMISETAS.includes(c.i));
+const opcoes=(arr,sel)=>arr.map(i=>`<option value="${i}" ${i===sel?"selected":""}>${nomeProduto(i)}</option>`).join("");
+const opTam=(i,t)=>tamanhos(i).map(v=>`<option value="${v}" ${v===t?"selected":""}>${v}</option>`).join("");
+const miniatura=i=>PRODUTOS[i][5]?`<img src="${PRODUTOS[i][5]}" alt="${PRODUTOS[i][0]}">`:'<span class="no-photo">Sem foto</span>';
+function criarBuilder(alvo,tipo,preGift=null){
+ const box=$(alvo),c=COMBOS[tipo],arr=disponiveis(c);
+ const pref=c.tipo==="camiseta"?[NOVOS,NOVOS+1,NOVOS+2,NOVOS+3]:DESTAQUES;
+ const slots=Array.from({length:c.qtd},(_,j)=>({i:pref[j%pref.length]??arr[j%arr.length],t:""}));
+ if(c.gift)slots.push({i:preGift&&TENIS.includes(preGift)?preGift:DESTAQUES[0]??TENIS[0],t:""});
+ const render=()=>{
+ box.innerHTML=`<h2>${c.titulo}</h2><p>Escolha o modelo / cor e o tamanho de cada peça. ${c.off}% de desconto no Pix sobre os itens pagos.${c.gift?" Um tênis de brinde, sem custo.":""}</p><div class="bundle-grid">${slots.map((it,j)=>{
+ const gratis=c.gift&&j===c.qtd;return `<div class="bundle-slot ${gratis?"gift-slot":""}"><div data-preview="${j}">${miniatura(it.i)}</div><div><label for="${alvo}-p${j}">${gratis?"Tênis de brinde":(c.tipo==="tenis"?"Tênis ":"Camiseta ")+(j+1)} • modelo / cor</label><select id="${alvo}-p${j}" data-prod="${j}">${opcoes(gratis?TENIS:arr,it.i)}</select><label for="${alvo}-t${j}">Tamanho</label><select id="${alvo}-t${j}" data-size="${j}">${opTam(it.i,it.t)}</select><small class="slot-price" data-price="${j}">${gratis?"GRÁTIS":R(centavos(it.i)/100)}</small></div></div>`
+ }).join("")}</div><div class="bundle-totals"><div><s data-ref></s><strong data-total></strong><small data-economy></small></div><button class="go" type="button" data-incluir>Adicionar combo ao carrinho</button></div><p class="bundle-status" role="status"></p>`;
+ slots.forEach((it,j)=>it.t=box.querySelector(`[data-size="${j}"]`).value);
+ totals()
+ };
+ function totals(){const pagos=slots.slice(0,c.qtd),base=pagos.reduce((n,it)=>n+centavos(it.i),0),total=descontoCombo(pagos,c);box.querySelector("[data-ref]").textContent="Soma dos itens pagos: "+R(base/100);box.querySelector("[data-total]").textContent=R(total/100)+" no Pix";box.querySelector("[data-economy]").textContent="Você economiza "+R((base-total)/100)+(c.gift?" + tênis grátis":"")}
+ box.onchange=e=>{const j=e.target.dataset.prod,k=e.target.dataset.size;if(j!==undefined){const i=+e.target.value;slots[j].i=i;const t=box.querySelector(`[data-size="${j}"]`);t.innerHTML=opTam(i,"");slots[j].t=t.value;box.querySelector(`[data-preview="${j}"]`).innerHTML=miniatura(i);box.querySelector(`[data-price="${j}"]`).textContent=c.gift&&+j===c.qtd?"GRÁTIS":R(centavos(i)/100);totals()}else if(k!==undefined)slots[k].t=e.target.value};
+ box.onclick=e=>{if(!e.target.closest("[data-incluir]"))return;if(adicionarCombo(tipo,slots.slice(0,c.qtd),c.gift?slots[c.qtd]:null)){carrinho();location.hash="carrinho";box.querySelector(".bundle-status").textContent="Combo adicionado."}else box.querySelector(".bundle-status").textContent="Confira suas escolhas."};
+ render();box.hidden=false;
+}
+function abrirBuilder(tipo,gift=null){
+ const principal=tipo==="quatro",alvo=principal?"builder-main":"builder-other";criarBuilder(alvo,tipo,gift);
+ if(principal)$("montar4").setAttribute("aria-expanded","true");else{$("montar2").setAttribute("aria-expanded",String(tipo==="dupla"));$("montarTenis").setAttribute("aria-expanded",String(tipo==="tenis"))}
+ $(alvo).scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"})
+}
+function preencherOfertaCarrinho(){
+ const box=$("cartGift"),quatro=camisetasAvulsas().slice(0,4);box.hidden=quatro.length<4;
+ if(box.hidden){box.innerHTML="";return}
+ const i=DESTAQUES[0]??TENIS[0],base=quatro.reduce((n,c)=>n+centavos(c.i),0);
+ box.innerHTML=`<strong>Você ganhou acesso ao combo de 4 camisetas!</strong><p>Escolha o tênis de brinde e aplique 40% de desconto sobre as quatro camisetas avulsas: de ${R(base/100)} por ${R(descontoCombo(quatro,COMBOS.quatro)/100)}.</p><label for="cartGiftModel">Modelo / cor do tênis</label><select id="cartGiftModel">${opcoes(TENIS,i)}</select><label for="cartGiftSize">Tamanho</label><select id="cartGiftSize">${opTam(i,"")}</select><button class="go" id="aplicaBrinde">Aplicar promoção e incluir brinde</button><small>Escolha o brinde para continuar e garantir os 40%. Não acumula com outros combos.</small>`;
+ $("cartGiftModel").onchange=()=>{$("cartGiftSize").innerHTML=opTam(+$("cartGiftModel").value,"")};
+ $("aplicaBrinde").onclick=()=>{const itens=camisetasAvulsas().slice(0,4),gift={i:+$("cartGiftModel").value,t:$("cartGiftSize").value};if(itens.length===4&&adicionarCombo("quatro",itens,gift)){cart=cart.filter(c=>!itens.includes(c));carrinho()}};
+}
 function carrinho(){
-$("abrir").textContent=`Carrinho (${cart.length})`;
-$("itens").innerHTML=cart.map((c,n)=>`<div class="it">${PRODUTOS[c.i][5]?`<img class="item-photo" src="${PRODUTOS[c.i][5]}" alt="">`:""}<span>${PRODUTOS[c.i][0]} ${PRODUTOS[c.i][1]}, tam. ${c.t}<br>${R(PRODUTOS[c.i][6])} no Pix</span><button data-rm="${n}">Remover</button></div>`).join("")||"<p>Carrinho vazio. Adicione um produto.</p>";etapa(0);
-$("total").textContent=R(somaPix());$("resumoItens").textContent=cart.length+" "+(cart.length===1?"item":"itens")+" • Total no Pix";$("totalInfo").textContent="Desconto já aplicado: "+R(soma()-somaPix())}
+ $("abrir").textContent=`Carrinho (${cart.length})`;
+ $("itens").innerHTML=cart.map((c,n)=>`<div class="it ${c.brinde?"gift-line":""}">${PRODUTOS[c.i][5]?`<img class="item-photo" src="${PRODUTOS[c.i][5]}" alt="">`:""}<span>${nomeProduto(c.i)}, tam. ${c.t}<br>${c.brinde?"<b>GRÁTIS • Brinde do combo</b>":R(precoItem(c)/100)+" no Pix"}${c.grupo?`<br><small>${COMBOS[c.tipo].titulo} • ${COMBOS[c.tipo].off}% OFF</small>`:""}</span><button data-rm="${n}">${c.grupo?"Remover combo":"Remover"}</button></div>`).join("")||"<p>Carrinho vazio. Adicione um produto.</p>";
+ etapa(0);preencherOfertaCarrinho();
+ $("total").textContent=R(somaPix());$("resumoItens").textContent=cart.length+" "+(cart.length===1?"item":"itens")+" • Total no Pix";$("totalInfo").textContent="Economia total (inclui brindes): "+R(soma()-somaPix())
+}
 document.onclick=e=>{const a=e.target.dataset.add,r=e.target.dataset.rm;
-if(a!==undefined){cart.push({i:+a,t:$("t"+a).value});carrinho();e.target.textContent="Adicionado";setTimeout(()=>e.target.textContent="Adicionar",900)}
-if(r!==undefined){cart.splice(+r,1);carrinho()}};
+ if(a!==undefined){cart.push({i:+a,t:$("t"+a).value});carrinho();e.target.textContent="Adicionado";setTimeout(()=>e.target.textContent="Adicionar",900)}
+ if(r!==undefined){const it=cart[+r];if(it?.grupo)cart=cart.filter(c=>c.grupo!==it.grupo);else cart.splice(+r,1);carrinho()}};
+function iniciarPromos(){
+ $("promoCollage").innerHTML=[0,1,2,3].map(j=>`<div class="promo-mini">${miniatura(NOVOS+j)}</div>`).join("")+`<div class="promo-shoe">${miniatura(DESTAQUES[0])}<span>BRINDE</span></div>`;
+ $("montar4").onclick=()=>abrirBuilder("quatro");$("montar2").onclick=()=>abrirBuilder("dupla");$("montarTenis").onclick=()=>abrirBuilder("tenis");
+ const rail=$("shoeRail");rail.innerHTML=DESTAQUES.map(i=>`<article class="shoe-card">${miniatura(i)}<strong>${PRODUTOS[i][0]}</strong><small>${PRODUTOS[i][1]}</small><b>${R(PRODUTOS[i][6])} no Pix</b><div class="shoe-actions"><button data-gift="${i}">Escolher de brinde</button><a href="#tenis">Ver no catálogo</a></div></article>`).join("");
+ rail.onclick=e=>{const b=e.target.closest("[data-gift]");if(b)abrirBuilder("quatro",+b.dataset.gift)};
+ let paused=matchMedia("(prefers-reduced-motion:reduce)").matches,hover=false,focus=false;
+ function mover(dir){const step=(rail.firstElementChild?.offsetWidth||200)+12,max=rail.scrollWidth-rail.clientWidth;let x=rail.scrollLeft+dir*step;if(x>max+3)x=0;if(x<0)x=max;rail.scrollTo({left:x,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}
+ $("shoePrev").onclick=()=>mover(-1);$("shoeNext").onclick=()=>mover(1);
+ const updatePause=()=>{$("shoePause").textContent=paused?"Reproduzir":"Pausar";$("shoePause").setAttribute("aria-pressed",String(paused))};updatePause();
+ $("shoePause").onclick=()=>{paused=!paused;updatePause()};rail.onpointerenter=()=>hover=true;rail.onpointerleave=()=>hover=false;rail.onfocusin=()=>focus=true;rail.onfocusout=()=>focus=false;
+ setInterval(()=>{if(!paused&&!hover&&!focus&&!$("home").hidden)mover(1)},3200);
+}
 $("abrir").onclick=()=>location.hash="carrinho";$("fechar").onclick=()=>location.hash="inicio";
 // Código Pix "copia e cola" (padrão BR Code)
 const f=(id,v)=>id+String(v.length).padStart(2,"0")+v;
@@ -329,18 +471,18 @@ function codigoPix(v){const s=f("00","01")+f("26",f("00","br.gov.bcb.pix")+f("01
 let rel,esp;
 function etapa(n){clearInterval(rel);clearTimeout(esp);
 $("tit").textContent=["Seu carrinho","Seus dados","Forma de pagamento","Aguarde","Pagamento Pix"][n];
-$("itens").hidden=n!==0;$("total").parentNode.hidden=n>2;
+$("itens").hidden=n!==0;$("cartGift").hidden=n!==0||camisetasAvulsas().length<4;$("total").parentNode.hidden=n>2;
 const passo=Math.min(n,2);for(let i=0;i<3;i++){const el=$("passo"+i);if(i===passo)el.setAttribute("aria-current","step");else el.removeAttribute("aria-current");el.classList.toggle("done",i<passo)}
-$("ir").hidden=n!=0||!cart.length;$("dados").hidden=n!=1;$("met").hidden=n!=2;$("load").hidden=n!=3;$("pag").hidden=n!=4;
+$("ir").hidden=n!=0||!cart.length;$("ir").disabled=camisetasAvulsas().length>=4;$("ir").textContent=$("ir").disabled?"Escolha o brinde para continuar":"Continuar para seus dados";$("dados").hidden=n!=1;$("met").hidden=n!=2;$("load").hidden=n!=3;$("pag").hidden=n!=4;
 document.querySelectorAll("[data-rm]").forEach(b=>b.hidden=n!=0)}
 function vai(n){etapa(n);scrollTo({top:0,behavior:"instant"});$("tit").focus({preventScroll:true})}
-$("ir").onclick=()=>vai(1);$("volta").onclick=()=>vai(0);
+$("ir").onclick=()=>{if(camisetasAvulsas().length<4)vai(1)};$("volta").onclick=()=>vai(0);
 function gerar(){if(!cart.length)return;const shoe=cart.map(c=>PRODUTOS[c.i]).find(p=>p[2]===CATS.tenis&&p[5])||PRODUTOS[NOVOS_CALCADOS];$("shoePreview").src=shoe[5];vai(3);esp=setTimeout(pagamento,matchMedia("(prefers-reduced-motion:reduce)").matches?10:1850)}
 $("dados").onsubmit=e=>{e.preventDefault();confere();if(!$("dados").reportValidity())return;vai(2)};$("opix").onclick=gerar;$("vdados").onclick=()=>vai(1);$("novo").onclick=gerar;$("voltarPix").onclick=()=>vai(1);
 function pagamento(){vai(4);$("pixValor").textContent=R(somaPix());$("cod").hidden=true;$("copiarPedido").textContent="Copiar dados do pedido";$("ativo").hidden=false;$("novo").hidden=true;$("cp").textContent="Copiar código";
 const c=codigoPix(somaPix());$("cod").value=c;$("qr").innerHTML="";
 if(window.QRCode)new QRCode($("qr"),{text:c,width:260,height:260,correctLevel:QRCode.CorrectLevel.M});else $("qr").textContent="QR code indisponível. Use o código abaixo.";
-const v=id=>$(id).value.trim(),msg=`Pedido de ${v("cli")}\n${cart.map(c=>`- ${PRODUTOS[c.i][0]} ${PRODUTOS[c.i][1]} (${c.t})`).join("\n")}\nTotal no Pix (20% de desconto): ${R(somaPix())}\nCelular: ${v("tel")}\nE-mail: ${v("mail")}\nCPF: ${v("cpf")}\nEndereço: ${v("rua")}, ${v("num")}, ${v("bairro")}, ${v("uf")}, CEP ${v("cep")}${v("complemento")?", Complemento: "+v("complemento"):""}`;
+const v=id=>$(id).value.trim(),msg=`Pedido de ${v("cli")}\n${cart.map(c=>`- ${PRODUTOS[c.i][0]} ${PRODUTOS[c.i][1]} (${c.t}) — ${c.brinde?"BRINDE R$ 0,00":R(precoItem(c)/100)}${c.grupo?" | "+COMBOS[c.tipo].titulo+" ("+COMBOS[c.tipo].off+"% OFF) "+c.grupo:""}`).join("\n")}\nTotal no Pix: ${R(somaPix())}\nCelular: ${v("tel")}\nE-mail: ${v("mail")}\nCPF: ${v("cpf")}\nEndereço: ${v("rua")}, ${v("num")}, ${v("bairro")}, ${v("uf")}, CEP ${v("cep")}${v("complemento")?", Complemento: "+v("complemento"):""}`;
 $("copiarPedido").onclick=async()=>{try{await navigator.clipboard.writeText(msg);$("copiarPedido").textContent="Dados copiados"}catch(e){$("copiarPedido").textContent="Não foi possível copiar. Confira os dados antes de pagar."}};
  $("zap").innerHTML=LOJA.whatsapp?`<a target="_blank" rel="noopener" style="color:inherit" href="https://wa.me/${LOJA.whatsapp}?text=${encodeURIComponent(msg)}">Enviar pedido no WhatsApp</a>`:"";
 $("tempo").textContent="Pix de "+R(somaPix())+". Confira o recebedor no aplicativo do banco antes de pagar.";
@@ -376,7 +518,7 @@ grupos.forEach(n=>{g.insertAdjacentHTML("beforeend",`<h3 class="grupo">${n}</h3>
 if(p[7]){cards[k].classList.add("foto");if(p[2]===CATS.tenis)cards[k].classList.add("calcado");cards[k].querySelector(".ft").insertAdjacentHTML("afterend",`<div class="thumbs">${p[7].map((u,j)=>`<button type="button" aria-label="Foto ${j+1} de ${p[0]}" aria-pressed="${j===0}"><img src="${u}" alt=""></button>`).join("")}</div>`)}})})};
 $("grid").onclick=e=>{const b=e.target.closest(".thumbs button");if(!b)return;const p=b.closest(".p");p.querySelector(".ft img").src=b.querySelector("img").src;p.querySelectorAll(".thumbs button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)))};
 OFERTAS.unshift([NOVOS_CALCADOS,"tenis","Seu próximo tênis está aqui."],[NOVOS,"camisas","Nike Dri-FIT em três cores."]);
-slide(0);rota();
+iniciarPromos();slide(0);rota();
 </script>
 </body>
 </html>
