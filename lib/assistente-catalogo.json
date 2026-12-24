@@ -619,5 +619,285 @@
       "GGG"
     ],
     "esgotado": false
+  },
+  {
+    "id": 41,
+    "nome": "Tênis Nike Initiator Masculino preto",
+    "marca": "Nike",
+    "categoria": "Tênis e chinelos",
+    "cheio": 9363,
+    "pix": 7490,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 42,
+    "nome": "Tênis Nike Ebernon Low Premium Masculino branco",
+    "marca": "Nike",
+    "categoria": "Tênis e chinelos",
+    "cheio": 8738,
+    "pix": 6990,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 43,
+    "nome": "Tênis Nike Stratos Shift 2000 Infantil preto",
+    "marca": "Nike",
+    "categoria": "Tênis e chinelos",
+    "cheio": 8113,
+    "pix": 6490,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 44,
+    "nome": "Tênis Nike Court Borough Low Recraft Júnior azul-escuro e preto",
+    "marca": "Nike",
+    "categoria": "Tênis e chinelos",
+    "cheio": 7488,
+    "pix": 5990,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 45,
+    "nome": "Tênis Nike V5 Run Masculino prata",
+    "marca": "Nike",
+    "categoria": "Tênis e chinelos",
+    "cheio": 9613,
+    "pix": 7690,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 46,
+    "nome": "Tênis Nike Court Vision Low Masculino preto e vermelho",
+    "marca": "Nike",
+    "categoria": "Tênis e chinelos",
+    "cheio": 8238,
+    "pix": 6590,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 47,
+    "nome": "Tênis Nike Air Force 1 '07 Edge Masculino preto",
+    "marca": "Nike",
+    "categoria": "Tênis e chinelos",
+    "cheio": 9988,
+    "pix": 7990,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 48,
+    "nome": "Tênis Nike Court Vision Alta Feminino branco",
+    "marca": "Nike",
+    "categoria": "Tênis e chinelos",
+    "cheio": 8988,
+    "pix": 7190,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 49,
+    "nome": "Tênis Jordan 1 Flight Low Masculino preto",
+    "marca": "Jordan",
+    "categoria": "Tênis e chinelos",
+    "cheio": 9863,
+    "pix": 7890,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 50,
+    "nome": "Tênis Nike Shox TL Masculino preto e prata",
+    "marca": "Nike",
+    "categoria": "Tênis e chinelos",
+    "cheio": 9988,
+    "pix": 7990,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 51,
+    "nome": "Tênis Puma FlexFocus Lite Modern BDP azul e branco",
+    "marca": "Puma",
+    "categoria": "Tênis e chinelos",
+    "cheio": 7863,
+    "pix": 6290,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 52,
+    "nome": "Tênis Puma CA Pro McLaren preto",
+    "marca": "Puma",
+    "categoria": "Tênis e chinelos",
+    "cheio": 9738,
+    "pix": 7790,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 53,
+    "nome": "Tênis Puma Shuffle preto e branco",
+    "marca": "Puma",
+    "categoria": "Tênis e chinelos",
+    "cheio": 7613,
+    "pix": 6090,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 54,
+    "nome": "Tênis Puma Club II Unissex preto",
+    "marca": "Puma",
+    "categoria": "Tênis e chinelos",
+    "cheio": 8488,
+    "pix": 6790,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "esgotado": false
   }
 ]

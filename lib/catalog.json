@@ -295,5 +295,243 @@
    "GG",
    "GGG"
   ]
+ },
+ "p-nike-tenis-nike-initiator-masculino-preto": {
+  "nome": "Tênis Nike Initiator Masculino preto",
+  "marca": "Nike",
+  "cheio": 9363,
+  "avista": 7490,
+  "tamanhos": [
+   "35",
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43"
+  ]
+ },
+ "p-nike-tenis-nike-ebernon-low-premium-masculino-branco": {
+  "nome": "Tênis Nike Ebernon Low Premium Masculino branco",
+  "marca": "Nike",
+  "cheio": 8738,
+  "avista": 6990,
+  "tamanhos": [
+   "35",
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43"
+  ]
+ },
+ "p-nike-tenis-nike-stratos-shift-2000-infantil-preto": {
+  "nome": "Tênis Nike Stratos Shift 2000 Infantil preto",
+  "marca": "Nike",
+  "cheio": 8113,
+  "avista": 6490,
+  "tamanhos": [
+   "35",
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43"
+  ]
+ },
+ "p-nike-tenis-nike-court-borough-low-recraft-junior-azul-escuro-e-preto": {
+  "nome": "Tênis Nike Court Borough Low Recraft Júnior azul-escuro e preto",
+  "marca": "Nike",
+  "cheio": 7488,
+  "avista": 5990,
+  "tamanhos": [
+   "35",
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43"
+  ]
+ },
+ "p-nike-tenis-nike-v5-run-masculino-prata": {
+  "nome": "Tênis Nike V5 Run Masculino prata",
+  "marca": "Nike",
+  "cheio": 9613,
+  "avista": 7690,
+  "tamanhos": [
+   "35",
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43"
+  ]
+ },
+ "p-nike-tenis-nike-court-vision-low-masculino-preto-e-vermelho": {
+  "nome": "Tênis Nike Court Vision Low Masculino preto e vermelho",
+  "marca": "Nike",
+  "cheio": 8238,
+  "avista": 6590,
+  "tamanhos": [
+   "35",
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43"
+  ]
+ },
+ "p-nike-tenis-nike-air-force-1-07-edge-masculino-preto": {
+  "nome": "Tênis Nike Air Force 1 '07 Edge Masculino preto",
+  "marca": "Nike",
+  "cheio": 9988,
+  "avista": 7990,
+  "tamanhos": [
+   "35",
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43"
+  ]
+ },
+ "p-nike-tenis-nike-court-vision-alta-feminino-branco": {
+  "nome": "Tênis Nike Court Vision Alta Feminino branco",
+  "marca": "Nike",
+  "cheio": 8988,
+  "avista": 7190,
+  "tamanhos": [
+   "35",
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43"
+  ]
+ },
+ "p-jordan-tenis-jordan-1-flight-low-masculino-preto": {
+  "nome": "Tênis Jordan 1 Flight Low Masculino preto",
+  "marca": "Jordan",
+  "cheio": 9863,
+  "avista": 7890,
+  "tamanhos": [
+   "35",
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43"
+  ]
+ },
+ "p-nike-tenis-nike-shox-tl-masculino-preto-e-prata": {
+  "nome": "Tênis Nike Shox TL Masculino preto e prata",
+  "marca": "Nike",
+  "cheio": 9988,
+  "avista": 7990,
+  "tamanhos": [
+   "35",
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43"
+  ]
+ },
+ "p-puma-tenis-puma-flexfocus-lite-modern-bdp-azul-e-branco": {
+  "nome": "Tênis Puma FlexFocus Lite Modern BDP azul e branco",
+  "marca": "Puma",
+  "cheio": 7863,
+  "avista": 6290,
+  "tamanhos": [
+   "35",
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43"
+  ]
+ },
+ "p-puma-tenis-puma-ca-pro-mclaren-preto": {
+  "nome": "Tênis Puma CA Pro McLaren preto",
+  "marca": "Puma",
+  "cheio": 9738,
+  "avista": 7790,
+  "tamanhos": [
+   "35",
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43"
+  ]
+ },
+ "p-puma-tenis-puma-shuffle-preto-e-branco": {
+  "nome": "Tênis Puma Shuffle preto e branco",
+  "marca": "Puma",
+  "cheio": 7613,
+  "avista": 6090,
+  "tamanhos": [
+   "35",
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43"
+  ]
+ },
+ "p-puma-tenis-puma-club-ii-unissex-preto": {
+  "nome": "Tênis Puma Club II Unissex preto",
+  "marca": "Puma",
+  "cheio": 8488,
+  "avista": 6790,
+  "tamanhos": [
+   "35",
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43"
+  ]
  }
 }
