@@ -1,6 +1,6 @@
 const assert=require("node:assert/strict"),crypto=require("node:crypto");
 const {catalogo}=require("../lib/assistente");
-const {orderDetails,restrictions,payload,confirmedStatus,signature,mode,customer}=require("../lib/mercadopago");
+const {orderDetails,restrictions,payload,confirmedStatus,signature,mode,customer,encryptCustomer,decryptCustomer}=require("../lib/mercadopago");
 const tee=catalogo.find(p=>p.nome.startsWith("Camiseta Dri-FIT")&&!p.esgotado);
 const shoe=catalogo.find(p=>p.nome==="Tênis branco"&&!p.esgotado);
 assert.ok(tee&&shoe);
@@ -39,3 +39,10 @@ const c=customer({nome:"Maria Teste",tel:"11999999999",mail:"m@example.com",cpf:
 assert.equal("cpf" in c,false);
 process.env.VERCEL_ENV="production";delete process.env.MP_MODE;assert.equal(mode(),null);
 console.log("Mercado Pago: testes de preço, promoções, métodos, status e assinatura passaram.");
+
+const testKey=crypto.randomBytes(32),encrypted=encryptCustomer(c,record.id,testKey);
+assert.equal(JSON.stringify(encrypted).includes(c.nome),false);
+assert.deepEqual(decryptCustomer({id:record.id,clienteEnc:encrypted},testKey),c);
+assert.throws(()=>decryptCustomer({id:"c011-"+"c".repeat(32),clienteEnc:encrypted},testKey));
+assert.throws(()=>decryptCustomer({id:record.id,clienteEnc:encrypted},crypto.randomBytes(32)));
+console.log("Proteção AES-GCM: ida e volta, chave divergente e vínculo do pedido passaram.");

@@ -1,5 +1,5 @@
 const {catalogo,authorized,redisOn,redis}=require("../lib/assistente");
-const {prefix,mode}=require("../lib/mercadopago");
+const {prefix,mode,decryptCustomer}=require("../lib/mercadopago");
 const manual=["aguardando_conferencia","confirmado_manualmente","enviado","cancelado"];
 module.exports=async(req,res)=>{
  res.setHeader("Cache-Control","no-store");
@@ -11,7 +11,7 @@ module.exports=async(req,res)=>{
   const pedidos=[];let parcial=false;
   if(redisOn())for(const p of test?[mpPrefix]:["c011:pedido:",mpPrefix]){
    let cursor="0",limit=0;
-   do{const r=await redis("SCAN",cursor,"MATCH",p+"*","COUNT",100);cursor=String(r[0]);const keys=r[1]||[];if(keys.length){const records=await redis("MGET",...keys);for(const v of records)if(v){const o=JSON.parse(v);delete o.fingerprint;delete o.checkoutUrl;if(!["confirmado_automaticamente","enviado","revisar_estorno"].includes(o.status))delete o.cliente;pedidos.push(o)}}limit++;}while(cursor!=="0"&&limit<10);
+   do{const r=await redis("SCAN",cursor,"MATCH",p+"*","COUNT",100);cursor=String(r[0]);const keys=r[1]||[];if(keys.length){const records=await redis("MGET",...keys);for(const v of records)if(v){const o=JSON.parse(v);delete o.fingerprint;delete o.checkoutUrl;if(["confirmado_automaticamente","enviado","revisar_estorno"].includes(o.status)&&o.clienteEnc){try{o.cliente=decryptCustomer(o)}catch{o.clienteIndisponivel=true;delete o.cliente;}}else if(!["confirmado_automaticamente","enviado","revisar_estorno"].includes(o.status))delete o.cliente;delete o.clienteEnc;pedidos.push(o)}}limit++;}while(cursor!=="0"&&limit<10);
    parcial=parcial||cursor!=="0";
   }
   pedidos.sort((a,b)=>b.criado.localeCompare(a.criado));
