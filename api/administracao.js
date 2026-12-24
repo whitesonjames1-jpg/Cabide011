@@ -15,7 +15,7 @@ module.exports=async(req,res)=>{
    parcial=parcial||cursor!=="0";
   }
   pedidos.sort((a,b)=>b.criado.localeCompare(a.criado));
-  return res.status(200).json({catalogo,pedidos,parcial,storage:redisOn(),test,ia:!!(redisOn()&&process.env.OPENAI_API_KEY&&process.env.OPENAI_MODEL)});
+  return res.status(200).json({catalogo,pedidos,parcial,storage:redisOn(),test,ia:!!(redisOn()&&((process.env.OPENAI_API_KEY&&process.env.OPENAI_MODEL)||(process.env.AI_GATEWAY_ENABLED==="true"&&process.env.AI_GATEWAY_MODEL)))});
  }
  if(req.method==="POST"){
   if(!redisOn())return res.status(503).json({erro:"Armazenamento não configurado"});
@@ -37,3 +37,4 @@ module.exports=async(req,res)=>{
  return res.status(405).json({erro:"Método não permitido"});
  }catch{return res.status(503).json({erro:"Dados indisponíveis"});}
 };
+
