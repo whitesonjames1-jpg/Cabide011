@@ -18,3 +18,13 @@ assert.equal(summarizeDaily("2026-12-23",[]).tracked,false);
 const heartbeat=normalize({event:"presenca",session,page:"inicio",ip:"127.0.0.1",card:"private"});
 assert.ok(heartbeat);assert.equal(heartbeat.ip,undefined);assert.equal(heartbeat.card,undefined);
 console.log("Atividade: presença, contagem por dia de Brasília e resumo passaram.");
+const {groupSessions,safeRecord}=require("../api/atividade");
+const second="v-"+"b".repeat(32);
+const grouped=groupSessions([
+ {session,event:"visita",page:"inicio",at:"2026-12-24T15:00:00Z"},
+ {session:second,event:"visita",page:"tenis",at:"2026-12-24T15:01:00Z"},
+ {session,event:"produto",page:"camisas",at:"2026-12-24T15:02:00Z"}
+],[{session,lastSeen:Date.parse("2026-12-24T15:03:00Z")}]);
+assert.equal(grouped.length,2);assert.equal(grouped[0].eventCount,2);assert.equal(grouped[0].lastPage,"camisas");assert.equal(grouped[0].active,true);
+assert.equal(safeRecord({session,event:"visita",page:"inicio",at:"2026-12-24T15:00:00Z",ip:"private",card:"private"}).ip,undefined);
+console.log("Agrupamento e filtro de sessão passaram.");
