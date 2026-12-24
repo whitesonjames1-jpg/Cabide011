@@ -9,3 +9,12 @@ assert.equal(normalize({event:"visita",session,page:"https://invalid.example/per
 const event=normalize({event:"iniciou_pagamento",session,page:"carrinho",count:2,method:"pix",card:"do-not-store"});
 assert.equal(event.method,"pix");assert.equal(event.card,undefined);
 console.log("Atividade: validação e minimização passaram.");
+const {localDay,summarizeDaily}=require("../api/atividade");
+assert.equal(localDay(Date.parse("2026-12-25T01:00:00Z")),"2026-12-24");
+assert.equal(localDay(Date.parse("2026-12-25T04:00:00Z")),"2026-12-25");
+const daily=summarizeDaily("2026-12-24",["sessions","3","visita","5","produto","2","page:inicio","4","product:0","2"]);
+assert.equal(daily.sessions,3);assert.equal(daily.visits,5);assert.equal(daily.topPages[0].name,"inicio");assert.equal(daily.topProducts[0].count,2);
+assert.equal(summarizeDaily("2026-12-23",[]).tracked,false);
+const heartbeat=normalize({event:"presenca",session,page:"inicio",ip:"127.0.0.1",card:"private"});
+assert.ok(heartbeat);assert.equal(heartbeat.ip,undefined);assert.equal(heartbeat.card,undefined);
+console.log("Atividade: presença, contagem por dia de Brasília e resumo passaram.");
