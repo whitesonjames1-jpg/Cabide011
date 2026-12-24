@@ -230,5 +230,70 @@
    "GG",
    "GGG"
   ]
+ },
+ "p-puma-conjunto-puma-baseball-masculino-azul-marinho": {
+  "nome": "Conjunto Puma Baseball Masculino azul-marinho",
+  "marca": "Puma",
+  "cheio": 9988,
+  "avista": 7990,
+  "tamanhos": [
+   "P",
+   "M",
+   "G",
+   "GG",
+   "GGG"
+  ]
+ },
+ "p-nike-agasalho-nike-dri-fit-park26-infantil-preto": {
+  "nome": "Agasalho Nike Dri-FIT Park26 Infantil preto",
+  "marca": "Nike",
+  "cheio": 8738,
+  "avista": 6990,
+  "tamanhos": [
+   "P",
+   "M",
+   "G",
+   "GG",
+   "GGG"
+  ]
+ },
+ "p-puma-blusa-puma-half-zip-essentials-no-1-logo-preta": {
+  "nome": "Blusa Puma Half-Zip Essentials No. 1 Logo preta",
+  "marca": "Puma",
+  "cheio": 6238,
+  "avista": 4990,
+  "tamanhos": [
+   "P",
+   "M",
+   "G",
+   "GG",
+   "GGG"
+  ]
+ },
+ "p-nike-jaqueta-nike-club-athlete-masculina-preta": {
+  "nome": "Jaqueta Nike Club Athlete Masculina preta",
+  "marca": "Nike",
+  "cheio": 9363,
+  "avista": 7490,
+  "tamanhos": [
+   "P",
+   "M",
+   "G",
+   "GG",
+   "GGG"
+  ]
+ },
+ "p-puma-moletom-puma-essentials-no-1-logo-com-ziper-cinza": {
+  "nome": "Moletom Puma Essentials No. 1 Logo com zíper cinza",
+  "marca": "Puma",
+  "cheio": 7488,
+  "avista": 5990,
+  "tamanhos": [
+   "P",
+   "M",
+   "G",
+   "GG",
+   "GGG"
+  ]
  }
 }

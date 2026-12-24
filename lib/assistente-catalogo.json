@@ -539,5 +539,85 @@
       "GGG"
     ],
     "esgotado": false
+  },
+  {
+    "id": 36,
+    "nome": "Conjunto Puma Baseball Masculino azul-marinho",
+    "marca": "Puma",
+    "categoria": "Conjuntos",
+    "cheio": 9988,
+    "pix": 7990,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 37,
+    "nome": "Agasalho Nike Dri-FIT Park26 Infantil preto",
+    "marca": "Nike",
+    "categoria": "Conjuntos",
+    "cheio": 8738,
+    "pix": 6990,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 38,
+    "nome": "Blusa Puma Half-Zip Essentials No. 1 Logo preta",
+    "marca": "Puma",
+    "categoria": "Jaquetas",
+    "cheio": 6238,
+    "pix": 4990,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 39,
+    "nome": "Jaqueta Nike Club Athlete Masculina preta",
+    "marca": "Nike",
+    "categoria": "Jaquetas",
+    "cheio": 9363,
+    "pix": 7490,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 40,
+    "nome": "Moletom Puma Essentials No. 1 Logo com zíper cinza",
+    "marca": "Puma",
+    "categoria": "Jaquetas",
+    "cheio": 7488,
+    "pix": 5990,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
   }
 ]
