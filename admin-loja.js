@@ -11,4 +11,21 @@ function showTab(i){tabs.forEach(([_,s],j)=>s.hidden=i!==j);Array.from(nav.query
 tabs.forEach(([label],i)=>{const b=node("button",label);b.type="button";b.dataset.tab=i;b.onclick=()=>showTab(i);nav.append(b);});
 refreshActivity.onclick=analytics;showTab(0);
 const oldLogout=$("logout").onclick;$("logout").onclick=()=>{oldLogout();overview.textContent="";eventList.replaceChildren();showTab(0);};
+
+const pollInfo=node("p","");pollInfo.setAttribute("role","status");sections[0].insertBefore(pollInfo,$("orders"));
+let polling=false,tick=0;
+async function syncPayments(){
+ if(!token||polling||document.visibilityState!=="visible")return;
+ const current=token;polling=true;try{
+ const r=await fetch("/api/mp-reconcile",{method:"POST",cache:"no-store",headers:{Authorization:"Bearer "+current}});
+ const d=await r.json();if(current!==token)return;
+ if(!r.ok)throw Error(d.erro||"Consulta indisponível");
+ pollInfo.textContent="Pagamentos consultados: "+d.checked+" · "+new Date().toLocaleTimeString("pt-BR")+(d.retry?" · "+d.retry+" serão consultados novamente":"");
+ if(d.checked&&current===token)await load();
+ }catch(e){if(current===token)pollInfo.textContent="Consulta automática: "+e.message;}finally{polling=false;}
+}
+$("auth").addEventListener("submit",()=>{clearInterval(tick);tick=setInterval(syncPayments,60000);setTimeout(syncPayments,1500);});
+$("refresh").addEventListener("click",syncPayments);
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")syncPayments();});
+$("logout").addEventListener("click",()=>{clearInterval(tick);pollInfo.textContent="";});
 })();

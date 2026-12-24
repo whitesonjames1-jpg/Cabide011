@@ -1,7 +1,7 @@
 {
   "functions": {
     "api/*.js": {
-      "maxDuration": 15
+      "maxDuration": 30
     }
   },
   "headers": [
@@ -38,6 +38,12 @@
           "value": "no-store"
         }
       ]
+    }
+  ],
+  "crons": [
+    {
+      "path": "/api/mp-reconcile",
+      "schedule": "0 12 * * *"
     }
   ]
 }
