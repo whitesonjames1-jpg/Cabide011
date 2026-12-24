@@ -1,0 +1,492 @@
+[
+  {
+    "id": 0,
+    "nome": "Camisa polo",
+    "marca": "Lacoste",
+    "categoria": "Camisas",
+    "cheio": 6874,
+    "pix": 5499,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ]
+  },
+  {
+    "id": 1,
+    "nome": "Camiseta básica",
+    "marca": "Tommy Hilfiger",
+    "categoria": "Camisas",
+    "cheio": 4999,
+    "pix": 3999,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ]
+  },
+  {
+    "id": 2,
+    "nome": "Jaqueta",
+    "marca": "Zara",
+    "categoria": "Jaquetas",
+    "cheio": 8749,
+    "pix": 6999,
+    "tamanhos": [
+      "P",
+      "M",
+      "G"
+    ]
+  },
+  {
+    "id": 3,
+    "nome": "Tênis casual",
+    "marca": "Nike",
+    "categoria": "Tênis e chinelos",
+    "cheio": 14374,
+    "pix": 11499,
+    "tamanhos": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42"
+    ]
+  },
+  {
+    "id": 4,
+    "nome": "Tênis de couro",
+    "marca": "Lacoste",
+    "categoria": "Tênis e chinelos",
+    "cheio": 16249,
+    "pix": 12999,
+    "tamanhos": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42"
+    ]
+  },
+  {
+    "id": 5,
+    "nome": "Boné aba curva",
+    "marca": "Nike",
+    "categoria": "Bonés",
+    "cheio": 3749,
+    "pix": 2999,
+    "tamanhos": [
+      "Único"
+    ]
+  },
+  {
+    "id": 6,
+    "nome": "Boné clássico",
+    "marca": "Tommy Hilfiger",
+    "categoria": "Bonés",
+    "cheio": 4374,
+    "pix": 3499,
+    "tamanhos": [
+      "Único"
+    ]
+  },
+  {
+    "id": 7,
+    "nome": "Calça jeans",
+    "marca": "Zara",
+    "categoria": "Calças",
+    "cheio": 7499,
+    "pix": 5999,
+    "tamanhos": [
+      "38",
+      "40",
+      "42",
+      "44"
+    ]
+  },
+  {
+    "id": 8,
+    "nome": "Bermuda esportiva",
+    "marca": "Nike",
+    "categoria": "Bermudas",
+    "cheio": 4374,
+    "pix": 3499,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ]
+  },
+  {
+    "id": 9,
+    "nome": "Kit 3 pares de meia",
+    "marca": "Lacoste",
+    "categoria": "Meias",
+    "cheio": 3124,
+    "pix": 2499,
+    "tamanhos": [
+      "Único"
+    ]
+  },
+  {
+    "id": 10,
+    "nome": "Moletom com capuz",
+    "marca": "Nike",
+    "categoria": "Jaquetas",
+    "cheio": 10624,
+    "pix": 8499,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ]
+  },
+  {
+    "id": 11,
+    "nome": "Camisa social",
+    "marca": "Tommy Hilfiger",
+    "categoria": "Camisas",
+    "cheio": 8124,
+    "pix": 6499,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ]
+  },
+  {
+    "id": 12,
+    "nome": "Calça de moletom",
+    "marca": "Nike",
+    "categoria": "Calças",
+    "cheio": 6874,
+    "pix": 5499,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ]
+  },
+  {
+    "id": 13,
+    "nome": "Tênis urbano",
+    "marca": "Tommy Hilfiger",
+    "categoria": "Tênis e chinelos",
+    "cheio": 13749,
+    "pix": 10999,
+    "tamanhos": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42"
+    ]
+  },
+  {
+    "id": 14,
+    "nome": "Bermuda de sarja",
+    "marca": "Lacoste",
+    "categoria": "Bermudas",
+    "cheio": 6874,
+    "pix": 5499,
+    "tamanhos": [
+      "38",
+      "40",
+      "42",
+      "44"
+    ]
+  },
+  {
+    "id": 15,
+    "nome": "Kit 3 pares de meia",
+    "marca": "Nike",
+    "categoria": "Meias",
+    "cheio": 2499,
+    "pix": 1999,
+    "tamanhos": [
+      "Único"
+    ]
+  },
+  {
+    "id": 16,
+    "nome": "Camiseta Dri-FIT branca",
+    "marca": "Nike",
+    "categoria": "Camisas",
+    "cheio": 4999,
+    "pix": 3999,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ]
+  },
+  {
+    "id": 17,
+    "nome": "Camiseta Dri-FIT azul-marinho",
+    "marca": "Nike",
+    "categoria": "Camisas",
+    "cheio": 4999,
+    "pix": 3999,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ]
+  },
+  {
+    "id": 18,
+    "nome": "Camiseta Dri-FIT preta",
+    "marca": "Nike",
+    "categoria": "Camisas",
+    "cheio": 4999,
+    "pix": 3999,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ]
+  },
+  {
+    "id": 19,
+    "nome": "Camiseta Just Do It branca",
+    "marca": "Nike",
+    "categoria": "Camisas",
+    "cheio": 4999,
+    "pix": 3999,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ]
+  },
+  {
+    "id": 20,
+    "nome": "Calça Jogador",
+    "marca": "Destroyed com respingos",
+    "categoria": "Calças",
+    "cheio": 7499,
+    "pix": 5999,
+    "tamanhos": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ]
+  },
+  {
+    "id": 21,
+    "nome": "Calça Jogador",
+    "marca": "Preta lisa",
+    "categoria": "Calças",
+    "cheio": 7499,
+    "pix": 5999,
+    "tamanhos": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ]
+  },
+  {
+    "id": 22,
+    "nome": "Calça Jogador",
+    "marca": "Preta com detalhes azuis",
+    "categoria": "Calças",
+    "cheio": 7499,
+    "pix": 5999,
+    "tamanhos": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ]
+  },
+  {
+    "id": 23,
+    "nome": "Camiseta básica preta",
+    "marca": "Zara",
+    "categoria": "Camisas",
+    "cheio": 4999,
+    "pix": 3999,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ]
+  },
+  {
+    "id": 24,
+    "nome": "Camiseta básica branca",
+    "marca": "Zara",
+    "categoria": "Camisas",
+    "cheio": 4999,
+    "pix": 3999,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ]
+  },
+  {
+    "id": 25,
+    "nome": "Jaqueta bomber preta",
+    "marca": "Zara",
+    "categoria": "Jaquetas",
+    "cheio": 8749,
+    "pix": 6999,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ]
+  },
+  {
+    "id": 26,
+    "nome": "Jaqueta azul-marinho",
+    "marca": "Tommy Hilfiger",
+    "categoria": "Jaquetas",
+    "cheio": 8749,
+    "pix": 6999,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ]
+  },
+  {
+    "id": 27,
+    "nome": "Jaqueta preta",
+    "marca": "Tommy Hilfiger",
+    "categoria": "Jaquetas",
+    "cheio": 8749,
+    "pix": 6999,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ]
+  },
+  {
+    "id": 28,
+    "nome": "Tênis branco",
+    "marca": "Nike",
+    "categoria": "Tênis e chinelos",
+    "cheio": 12990,
+    "pix": 10392,
+    "tamanhos": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42"
+    ]
+  },
+  {
+    "id": 29,
+    "nome": "Tênis preto e branco",
+    "marca": "Nike",
+    "categoria": "Tênis e chinelos",
+    "cheio": 13990,
+    "pix": 11192,
+    "tamanhos": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42"
+    ]
+  },
+  {
+    "id": 30,
+    "nome": "Tênis branco e azul-marinho",
+    "marca": "Louis Vuitton",
+    "categoria": "Tênis e chinelos",
+    "cheio": 14990,
+    "pix": 11992,
+    "tamanhos": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42"
+    ]
+  },
+  {
+    "id": 31,
+    "nome": "Tênis monograma preto e branco",
+    "marca": "Louis Vuitton",
+    "categoria": "Tênis e chinelos",
+    "cheio": 14490,
+    "pix": 11592,
+    "tamanhos": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42"
+    ]
+  },
+  {
+    "id": 32,
+    "nome": "Tênis floral branco e azul",
+    "marca": "Louis Vuitton",
+    "categoria": "Tênis e chinelos",
+    "cheio": 14290,
+    "pix": 11432,
+    "tamanhos": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42"
+    ]
+  },
+  {
+    "id": 33,
+    "nome": "Tênis preto com cadarço branco",
+    "marca": "Louis Vuitton",
+    "categoria": "Tênis e chinelos",
+    "cheio": 13490,
+    "pix": 10792,
+    "tamanhos": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42"
+    ]
+  },
+  {
+    "id": 34,
+    "nome": "Chinelo slide preto",
+    "marca": "Louis Vuitton",
+    "categoria": "Tênis e chinelos",
+    "cheio": 9990,
+    "pix": 7992,
+    "tamanhos": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42"
+    ]
+  }
+]
