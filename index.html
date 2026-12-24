@@ -43,14 +43,14 @@
   </div><div id="builder-other" class="bundle-builder" hidden></div></section>
   <section class="featured-products"><div class="section-head"><div><p class="eyebrow">VITRINE CABIDE 011</p><h2>Peças para presentear.</h2></div><a href="#catalogo" class="section-link">Explorar tudo ↗</a></div><div class="feature-grid" id="featuredGrid"></div></section>
   <section class="season-panel"><div class="season-copy"><p class="eyebrow">NATAL 011</p><h2>Seu próximo<br>visual começa aqui.</h2><p>20% de desconto no Pix em produtos avulsos. Frete incluído no preço.</p><button class="go" id="comprar">Ver categorias ↗</button></div><div class="hero" id="slide" aria-live="off"></div><div id="pts"></div></section>
-  <section class="shopping-help" id="ajuda"><div class="help-intro"><p class="eyebrow">COMPRAS</p><h2>Do clique<br>ao seu estilo.</h2><ol><li>Escolha a peça e o tamanho.</li><li>Informe seus dados e endereço.</li><li>Pague no Pix com o desconto indicado.</li><li>Envie o comprovante e aguarde a confirmação.</li></ol></div><div class="faq"><h2>Dúvidas frequentes</h2><details><summary><b>Como sei se meu pagamento foi confirmado?</b></summary><p>A confirmação é feita por nós, depois de conferir o valor na conta. Envie o comprovante e guarde-o até receber o pedido.</p></details>
+  <section class="shopping-help" id="ajuda"><div class="help-intro"><p class="eyebrow">COMPRAS</p><h2>Do clique<br>ao seu estilo.</h2><ol><li>Escolha a peça e o tamanho.</li><li>Informe seus dados e endereço.</li><li>Escolha Pix ou cartão compatível.</li><li>Acompanhe a confirmação do Mercado Pago.</li></ol></div><div class="faq"><h2>Dúvidas frequentes</h2><details><summary><b>Como sei se meu pagamento foi confirmado?</b></summary><p>A confirmação é feita após a verificação do pagamento no Mercado Pago. Guarde a referência do pedido.</p></details>
 <details><summary><b>Como faço se já paguei o Pix?</b></summary><p>Se já pagou, não pague novamente. Guarde o comprovante e envie os dados do pedido à loja para conferência.</p></details>
 <details><summary><b>O frete é cobrado à parte?</b></summary><p>Não. O frete já está incluído no valor do produto.</p></details>
 <details><summary><b>Qual é o prazo de entrega?</b></summary><p>Depende do seu endereço. Combine o prazo pelo atendimento antes do envio.</p></details>
 <details><summary><b>Como escolho o tamanho certo?</b></summary><p>Compare as medidas de uma peça sua que veste bem com as do produto. Na dúvida, peça as medidas antes de pagar.</p></details>
 <details><summary><b>Posso desistir da compra?</b></summary><p>Sim. Em compras pela internet, você tem 7 dias após o recebimento para desistir, com devolução dos valores pagos, inclusive frete.</p></details>
 <details><summary><b>E se o produto chegar com defeito ou diferente do pedido?</b></summary><p>Avise assim que perceber, com fotos. Para defeitos em roupas e calçados, o prazo legal para reclamar é de 90 dias.</p></details>
-<details><summary><b>Posso pagar no cartão ou parcelar?</b></summary><p>Não. O pagamento é somente por Pix.</p></details>
+<details><summary><b>Posso pagar no cartão ou parcelar?</b></summary><p>Sim. Cartões de crédito e débito compatíveis são aceitos pelo Mercado Pago. Os descontos anunciados são exclusivos do Pix.</p></details>
 <details><summary><b>Para que usam meu CPF e endereço?</b></summary><p>Somente para identificar o pedido, emitir a nota e fazer a entrega.</p></details>
 </div></section>
 </section>
@@ -84,35 +84,21 @@
 <div class="checkout-actions"><button type="button" id="volta">Voltar</button><button class="go">Ir para o pagamento</button></div>
 </form>
 <div id="met" class="checkout-panel" hidden>
-<div class="pay-method"><span class="pix-mark">PIX</span><div><strong>Pagamento via Pix</strong><small>Escaneie o QR Code ou copie o código no app do banco.</small></div></div>
-<button class="go" id="opix">Gerar QR Code Pix</button>
+<fieldset><legend>Escolha como pagar</legend><div id="mpOptions" class="field-grid"></div></fieldset><p id="mpMessage" class="helper" role="status">Preparando pagamento seguro…</p><button class="go" id="mpContinue" disabled>Continuar no Mercado Pago</button><p class="helper">Pagamento processado no Mercado Pago. O cartão é informado somente no ambiente seguro.</p>
 <div class="checkout-actions"><button id="vdados">Voltar aos dados</button></div>
 </div>
-<div id="load" class="checkout-panel" hidden role="status">
-<div class="box-stage" aria-hidden="true"><div class="shoe-box"></div><img id="shoePreview" class="shoe-preview" alt=""><div class="shoe-lid"></div><div class="scan-line"></div></div>
-<div class="load-track" aria-hidden="true"><span></span></div><p>Preparando seu QR Code Pix…</p>
-</div>
-<div id="pag" hidden>
-<div id="ativo" class="checkout-panel pay-result">
-<p class="pay-value" id="pixValor"></p><p class="pix-note">Total do pedido • Pix</p>
-<div class="qr-frame"><div id="qr"></div></div>
-<p id="tempo" role="status"></p>
-<textarea readonly id="cod" aria-label="Pix copia e cola" hidden></textarea>
-<p><button class="go" id="cp">Copiar código Pix</button></p>
-<p><button type="button" id="registroPedido">Registrar referência do pedido (opcional)</button></p><p id="registroStatus" class="helper" role="status"></p><p><button type="button" id="copiarPedido">Copiar dados do pedido</button></p><p id="zap" class="helper"></p>
-<p><button type="button" id="voltarPix">Voltar aos dados</button></p>
-</div><button class="go" id="novo" hidden>Gerar novo código</button>
-</div>
+<div id="load" class="checkout-panel" hidden role="status">Criando cobrança segura…</div>
+<div id="pag" hidden></div>
 <p><button id="fechar">Continuar comprando</button></p>
 </section>
 </main>
-<footer class="store-footer"><div class="footer-top"><div><a class="footer-brand" href="#inicio">CABIDE<span>011</span></a><p>Roupas, tênis e bonés.</p></div><div><h3>Comprar</h3><a href="#catalogo">Todos os produtos</a><a href="#tenis">Tênis</a><a href="#camisas">Camisetas</a><a href="#bones">Bonés</a></div><div><h3>Atendimento</h3><a href="#inicio" id="footerAjuda">Dúvidas frequentes</a><a href="#carrinho">Seu carrinho</a><button id="footerChat">Fale com o assistente</button></div></div><div class="footer-bottom"><span>Cabide 011</span><span>Revenda independente. As marcas citadas pertencem aos seus donos.</span><span>Pagamento via Pix</span></div></footer>
+<footer class="store-footer"><div class="footer-top"><div><a class="footer-brand" href="#inicio">CABIDE<span>011</span></a><p>Roupas, tênis e bonés.</p></div><div><h3>Comprar</h3><a href="#catalogo">Todos os produtos</a><a href="#tenis">Tênis</a><a href="#camisas">Camisetas</a><a href="#bones">Bonés</a></div><div><h3>Atendimento</h3><a href="#inicio" id="footerAjuda">Dúvidas frequentes</a><a href="#carrinho">Seu carrinho</a><button id="footerChat">Fale com o assistente</button></div></div><div class="footer-bottom"><span>Cabide 011</span><span>Revenda independente. As marcas citadas pertencem aos seus donos.</span><span>Pix e cartões via Mercado Pago</span></div></footer>
 <dialog id="nav"><div class="dialog-head"><h2>Explorar</h2><button id="xnav" aria-label="Fechar menu">×</button></div><div id="links"></div></dialog><dialog id="searchDialog"><div class="dialog-head"><h2>Encontre seu produto</h2><button id="searchClose" aria-label="Fechar busca">×</button></div><form id="searchForm"><label for="searchInput">O que você está procurando?</label><div class="search-field"><input id="searchInput" type="search" placeholder="Ex.: tênis branco, camiseta preta" maxlength="100"><button class="go" type="submit">Buscar</button></div></form><div id="searchSuggestions"></div></dialog><dialog id="productDialog"><div class="dialog-head"><h2>Detalhes do produto</h2><button id="productClose" aria-label="Fechar detalhes">×</button></div><div id="productDetails"></div></dialog><div id="storeToast" role="status" hidden></div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
 <script>
 // ===== EDITE AQUI =====
-const LOJA={nome:"Cabide 011", whatsapp:"", chavePix:"593b21c9-2fca-4bfc-95b2-790b2decb751", recebedor:"CABIDE 011", cidade:"SAO PAULO"};
+const LOJA={nome:"Cabide 011", whatsapp:""};
 // whatsapp: 55 + DDD + número, só dígitos. foto: link ou nome do arquivo da imagem.
 const PRODUTOS=[
 ["Camisa polo","Lacoste","Camisas",132.9,"P M G GG",""],
@@ -341,33 +327,16 @@ function iniciarPromos(){
  setInterval(()=>{if(!paused&&!hover&&!focus&&!$("home").hidden)mover(1)},3200);
 }
 $("abrir").onclick=()=>location.hash="carrinho";$("fechar").onclick=()=>location.hash="inicio";
-// Código Pix "copia e cola" (padrão BR Code)
-const f=(id,v)=>id+String(v.length).padStart(2,"0")+v;
-const limpa=(s,n)=>s.normalize("NFD").replace(/[^A-Za-z0-9 ]/g,"").slice(0,n);
-function crc(s){let c=0xFFFF;for(const ch of s){c^=ch.charCodeAt(0)<<8;for(let i=0;i<8;i++)c=(c&0x8000?(c<<1)^0x1021:c<<1)&0xFFFF}return c.toString(16).toUpperCase().padStart(4,"0")}
-function codigoPix(v){const s=f("00","01")+f("26",f("00","br.gov.bcb.pix")+f("01",LOJA.chavePix))+f("52","0000")+f("53","986")+f("54",v.toFixed(2))+f("58","BR")+f("59",limpa(LOJA.recebedor,25))+f("60",limpa(LOJA.cidade,15))+f("62",f("05","***"))+"6304";return s+crc(s)}
 let rel,esp;
 function etapa(n){clearInterval(rel);clearTimeout(esp);
-$("tit").textContent=["Seu carrinho","Seus dados","Forma de pagamento","Aguarde","Pagamento Pix"][n];
+$("tit").textContent=["Seu carrinho","Seus dados","Forma de pagamento","Aguarde","Pagamento"][n];
 $("itens").hidden=n!==0;$("cartGift").hidden=n!==0||camisetasAvulsas().length<4;$("total").parentNode.hidden=n>2;
 const passo=Math.min(n,2);for(let i=0;i<3;i++){const el=$("passo"+i);if(i===passo)el.setAttribute("aria-current","step");else el.removeAttribute("aria-current");el.classList.toggle("done",i<passo)}
 $("ir").hidden=n!=0||!cart.length;$("ir").disabled=camisetasAvulsas().length>=4;$("ir").textContent=$("ir").disabled?"Escolha o brinde para continuar":"Continuar para seus dados";$("dados").hidden=n!=1;$("met").hidden=n!=2;$("load").hidden=n!=3;$("pag").hidden=n!=4;
 document.querySelectorAll("[data-rm]").forEach(b=>b.hidden=n!=0)}
 function vai(n){etapa(n);scrollTo({top:0,behavior:"instant"});$("tit").focus({preventScroll:true})}
 $("ir").onclick=()=>{if(camisetasAvulsas().length<4)vai(1)};$("volta").onclick=()=>vai(0);
-function gerar(){if(!cart.length)return;const shoe=cart.map(c=>PRODUTOS[c.i]).find(p=>p[2]===CATS.tenis&&p[5])||PRODUTOS[NOVOS_CALCADOS];$("shoePreview").src=shoe[5];vai(3);esp=setTimeout(pagamento,matchMedia("(prefers-reduced-motion:reduce)").matches?10:1850)}
-$("dados").onsubmit=e=>{e.preventDefault();confere();if(!$("dados").reportValidity())return;vai(2)};$("opix").onclick=gerar;$("vdados").onclick=()=>vai(1);$("novo").onclick=gerar;$("voltarPix").onclick=()=>vai(1);
-function pagamento(){vai(4);$("pixValor").textContent=R(somaPix());$("cod").hidden=true;$("copiarPedido").textContent="Copiar dados do pedido";$("ativo").hidden=false;$("novo").hidden=true;$("cp").textContent="Copiar código";
-const c=codigoPix(somaPix());$("cod").value=c;$("qr").innerHTML="";
-if(window.QRCode)new QRCode($("qr"),{text:c,width:260,height:260,correctLevel:QRCode.CorrectLevel.M});else $("qr").textContent="QR code indisponível. Use o código abaixo.";
-const v=id=>$(id).value.trim();let msg=`Pedido de ${v("cli")}\n${cart.map(c=>`- ${PRODUTOS[c.i][0]} ${PRODUTOS[c.i][1]} (${c.t}) — ${c.brinde?"BRINDE R$ 0,00":R(precoItem(c)/100)}${c.grupo?" | "+COMBOS[c.tipo].titulo+" ("+COMBOS[c.tipo].off+"% OFF) "+c.grupo:""}`).join("\n")}\nTotal no Pix: ${R(somaPix())}\nCelular: ${v("tel")}\nE-mail: ${v("mail")}\nCPF: ${v("cpf")}\nEndereço: ${v("rua")}, ${v("num")}, ${v("bairro")}, ${v("uf")}, CEP ${v("cep")}${v("complemento")?", Complemento: "+v("complemento"):""}`;
-const registro=$("registroPedido"),regStatus=$("registroStatus");registro.disabled=false;regStatus.textContent="O registro salva apenas itens, valor e referência; não confirma o pagamento.";let registroId=null;registro.onclick=async()=>{registro.disabled=true;try{if(!registroId)registroId="c011-"+Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,"0")).join("");const r=await fetch("/api/registro",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:registroId,itens:cart.map(({i,t,grupo,tipo,brinde})=>({i,t,grupo,tipo,brinde}))})});const j=await r.json();if(!r.ok)throw Error();regStatus.textContent="Referência: "+j.id+" — aguardando conferência.";msg+="\nReferência: "+j.id;if(LOJA.whatsapp){const a=$("zap").querySelector("a");if(a)a.href="https://wa.me/"+LOJA.whatsapp+"?text="+encodeURIComponent(msg)}}catch{regStatus.textContent="Não foi possível registrar. O checkout Pix continua disponível.";registro.disabled=false;}};
-$("copiarPedido").onclick=async()=>{try{await navigator.clipboard.writeText(msg);$("copiarPedido").textContent="Dados copiados"}catch(e){$("copiarPedido").textContent="Não foi possível copiar. Confira os dados antes de pagar."}};
- $("zap").innerHTML=LOJA.whatsapp?`<a target="_blank" rel="noopener" style="color:inherit" href="https://wa.me/${LOJA.whatsapp}?text=${encodeURIComponent(msg)}">Enviar pedido no WhatsApp</a>`:"";
-$("tempo").textContent="Pix de "+R(somaPix())+". Confira o recebedor no aplicativo do banco antes de pagar.";
-if(!LOJA.whatsapp)$("zap").textContent="Guarde o comprovante e os dados do pedido. A confirmação é manual.";
-}
-$("cp").onclick=async()=>{try{await navigator.clipboard.writeText($("cod").value);$("cp").textContent="Copiado"}catch(e){$("cod").hidden=false;$("cod").select();$("cp").textContent="Selecionado, copie manualmente"}};
+$("dados").onsubmit=e=>{e.preventDefault();confere();if(!$("dados").reportValidity())return;vai(2)};$("vdados").onclick=()=>vai(1);
 const QUATRO=[["bones","🧢"],["tenis","👟"],["camisas","👕"],["calcas","👖"]];
 let vez=0;
 function modelos(){$("tiles").innerHTML=QUATRO.map(([h,ic])=>{const l=PRODUTOS.filter(p=>p[2]==CATS[h]),p=l[vez%l.length];return `<a class="tile" href="#${h}"><div class="ft">${p[5]?foto(p[5],p[0]):`<span class="ic">${ic}</span>`}</div>${CATS[h]}<small>${p[1]}</small></a>`}).join("")}
@@ -399,6 +368,6 @@ $("grid").onclick=e=>{const b=e.target.closest(".thumbs button");if(!b)return;co
 OFERTAS.unshift([NOVOS_CALCADOS,"tenis","Seu próximo tênis está aqui."],[NOVOS,"camisas","Nike Dri-FIT em três cores."]);
 iniciarPromos();slide(0);rota();
 </script>
-<script src="/cabide-storefront.js" defer></script><script src="/assistente-loja.js" defer></script>
+<script src="/cabide-storefront.js" defer></script><script src="/mercadopago-loja.js" defer></script><script src="/assistente-loja.js" defer></script>
 </body>
 </html>

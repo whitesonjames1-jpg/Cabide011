@@ -1,0 +1,11 @@
+const assert=require("node:assert/strict"),{normalize}=require("../api/atividade");
+const session="v-"+"a".repeat(32);
+const record=normalize({event:"produto",session,page:"camisas",product:0,cpf:"do-not-store",email:"do-not-store"});
+assert.ok(record);assert.equal(record.cpf,undefined);assert.equal(record.email,undefined);
+assert.equal(normalize({event:"digitacao",session,page:"camisas"}),null);
+assert.equal(normalize({event:"visita",session:"nome-real",page:"camisas"}),null);
+assert.equal(normalize({event:"produto",session,page:"camisas",product:9999999}),null);
+assert.equal(normalize({event:"visita",session,page:"https://invalid.example/personal"}),null);
+const event=normalize({event:"iniciou_pagamento",session,page:"carrinho",count:2,method:"pix",card:"do-not-store"});
+assert.equal(event.method,"pix");assert.equal(event.card,undefined);
+console.log("Atividade: validação e minimização passaram.");
