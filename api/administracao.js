@@ -1,5 +1,5 @@
 const {catalogo,authorized,redisOn,redis}=require("../lib/assistente");
-const {prefix,mode,decryptCustomer}=require("../lib/mercadopago");
+const {prefix,mode,decryptCustomer,MPID}=require("../lib/mercadopago");
 const manual=["aguardando_conferencia","confirmado_manualmente","enviado","cancelado"];
 module.exports=async(req,res)=>{
  res.setHeader("Cache-Control","no-store");
@@ -25,6 +25,7 @@ module.exports=async(req,res)=>{
         const out={id:o.id,totalCent:o.totalCent,criado:o.criado,status:String(o.status||"aguardando_conferencia"),itens:o.itens.filter(i=>i&&typeof i==="object").map(i=>({nome:String(i.nome||"Produto"),tamanho:String(i.tamanho||""),brinde:i.brinde===true}))};
         if(["pix","credito","debito"].includes(o.method))out.method=o.method;
         if(["confirmado_automaticamente","enviado","revisar_estorno"].includes(o.status)){
+         if(MPID.test(String(o.mpId||"")))out.mpOrderId=o.mpId;
          try{const c=o.clienteEnc?decryptCustomer(o):o.cliente;if(c)out.cliente=Object.fromEntries(["nome","tel","mail","cep","uf","bairro","rua","num","complemento"].map(k=>[k,String(c[k]||"")]));}catch{out.clienteIndisponivel=true;}
         }
         pedidos.push(out);
