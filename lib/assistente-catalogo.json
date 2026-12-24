@@ -899,5 +899,345 @@
       "43"
     ],
     "esgotado": false
+  },
+  {
+    "id": 55,
+    "nome": "Jaqueta Nike Club Masculina preta",
+    "marca": "Nike",
+    "categoria": "Jaquetas",
+    "cheio": 8613,
+    "pix": 6890,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 56,
+    "nome": "Agasalho Nike Sportswear Infantil preto",
+    "marca": "Nike",
+    "categoria": "Conjuntos",
+    "cheio": 9363,
+    "pix": 7490,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 57,
+    "nome": "Blusão Nike Sportswear Club Masculino preto",
+    "marca": "Nike",
+    "categoria": "Jaquetas",
+    "cheio": 7238,
+    "pix": 5790,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 58,
+    "nome": "Jaqueta Nike Club Masculina verde",
+    "marca": "Nike",
+    "categoria": "Jaquetas",
+    "cheio": 8613,
+    "pix": 6890,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 59,
+    "nome": "Camiseta Jordan Jumpman Masculina vermelha",
+    "marca": "Jordan",
+    "categoria": "Camisas",
+    "cheio": 4988,
+    "pix": 3990,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 60,
+    "nome": "Camiseta Corinthians Nike Crest Masculina branca",
+    "marca": "Nike",
+    "categoria": "Camisas",
+    "cheio": 5738,
+    "pix": 4590,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 61,
+    "nome": "Camiseta Dri-FIT Nike Park Masculina preta",
+    "marca": "Nike",
+    "categoria": "Camisas",
+    "cheio": 4363,
+    "pix": 3490,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 62,
+    "nome": "Camiseta Nike Sportswear Icon Futura Masculina preta",
+    "marca": "Nike",
+    "categoria": "Camisas",
+    "cheio": 4613,
+    "pix": 3690,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 63,
+    "nome": "Camiseta Nike SB Masculina preta",
+    "marca": "Nike",
+    "categoria": "Camisas",
+    "cheio": 4863,
+    "pix": 3890,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 64,
+    "nome": "Camiseta Nike Sportswear Club Masculina preta",
+    "marca": "Nike",
+    "categoria": "Camisas",
+    "cheio": 4113,
+    "pix": 3290,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 65,
+    "nome": "Camiseta Corinthians Nike 2026 Pré-Jogo Infantil preta",
+    "marca": "Nike",
+    "categoria": "Camisas",
+    "cheio": 6238,
+    "pix": 4990,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 66,
+    "nome": "Jaqueta Nike Park Fleece Masculina preta",
+    "marca": "Nike",
+    "categoria": "Jaquetas",
+    "cheio": 8738,
+    "pix": 6990,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 67,
+    "nome": "Agasalho Dri-FIT Nike Park26 Masculino azul",
+    "marca": "Nike",
+    "categoria": "Conjuntos",
+    "cheio": 9863,
+    "pix": 7890,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 68,
+    "nome": "Blusão Jordan Brooklyn Masculino preto",
+    "marca": "Jordan",
+    "categoria": "Jaquetas",
+    "cheio": 8113,
+    "pix": 6490,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 69,
+    "nome": "Jaqueta Nike UV Repel Miler Masculina preta",
+    "marca": "Nike",
+    "categoria": "Jaquetas",
+    "cheio": 8988,
+    "pix": 7190,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 70,
+    "nome": "Blusão Jordan Brooklyn Labor Masculino cinza",
+    "marca": "Jordan",
+    "categoria": "Jaquetas",
+    "cheio": 8363,
+    "pix": 6690,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 71,
+    "nome": "Blusão Nike Standard Fleece Feminino azul",
+    "marca": "Nike",
+    "categoria": "Jaquetas",
+    "cheio": 7363,
+    "pix": 5890,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 72,
+    "nome": "Tênis Nike Initiator Masculino preto (394055-009)",
+    "marca": "Nike",
+    "categoria": "Tênis e chinelos",
+    "cheio": 9363,
+    "pix": 7490,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 73,
+    "nome": "Camiseta Corinthians Nike Crest Masculina preta",
+    "marca": "Nike",
+    "categoria": "Camisas",
+    "cheio": 5738,
+    "pix": 4590,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 74,
+    "nome": "Blusão Nike Club Hoodie Masculino branco",
+    "marca": "Nike",
+    "categoria": "Jaquetas",
+    "cheio": 8363,
+    "pix": 6690,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
+  },
+  {
+    "id": 75,
+    "nome": "Jaqueta Corinthians Nike Sportswear Club Fleece Masculino branca",
+    "marca": "Nike",
+    "categoria": "Jaquetas",
+    "cheio": 9738,
+    "pix": 7790,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
   }
 ]

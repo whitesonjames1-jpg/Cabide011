@@ -1,537 +1,814 @@
 {
- "p-nike-camiseta-dri-fit-branca": {
-  "nome": "Camiseta Dri-FIT branca",
-  "marca": "Nike",
-  "cheio": 4999,
-  "avista": 3999,
-  "tamanhos": [
-   "P",
-   "M",
-   "G",
-   "GG"
-  ]
- },
- "p-nike-camiseta-dri-fit-azul-marinho": {
-  "nome": "Camiseta Dri-FIT azul-marinho",
-  "marca": "Nike",
-  "cheio": 4999,
-  "avista": 3999,
-  "tamanhos": [
-   "P",
-   "M",
-   "G",
-   "GG"
-  ]
- },
- "p-nike-camiseta-dri-fit-preta": {
-  "nome": "Camiseta Dri-FIT preta",
-  "marca": "Nike",
-  "cheio": 4999,
-  "avista": 3999,
-  "tamanhos": [
-   "P",
-   "M",
-   "G",
-   "GG"
-  ]
- },
- "p-nike-camiseta-just-do-it-branca": {
-  "nome": "Camiseta Just Do It branca",
-  "marca": "Nike",
-  "cheio": 4999,
-  "avista": 3999,
-  "tamanhos": [
-   "P",
-   "M",
-   "G",
-   "GG"
-  ]
- },
- "p-jogador-calca-jogador-destroyed-com-respingos": {
-  "nome": "Calça Jogador destroyed com respingos",
-  "marca": "Jogador",
-  "cheio": 7499,
-  "avista": 5999,
-  "tamanhos": [
-   "38",
-   "40",
-   "42",
-   "44",
-   "46"
-  ]
- },
- "p-jogador-calca-jogador-preta-lisa": {
-  "nome": "Calça Jogador preta lisa",
-  "marca": "Jogador",
-  "cheio": 7499,
-  "avista": 5999,
-  "tamanhos": [
-   "38",
-   "40",
-   "42",
-   "44",
-   "46"
-  ]
- },
- "p-jogador-calca-jogador-preta-com-detalhes-azuis": {
-  "nome": "Calça Jogador preta com detalhes azuis",
-  "marca": "Jogador",
-  "cheio": 7499,
-  "avista": 5999,
-  "tamanhos": [
-   "38",
-   "40",
-   "42",
-   "44",
-   "46"
-  ]
- },
- "p-zara-camiseta-basica-preta": {
-  "nome": "Camiseta básica preta",
-  "marca": "Zara",
-  "cheio": 4999,
-  "avista": 3999,
-  "tamanhos": [
-   "P",
-   "M",
-   "G",
-   "GG"
-  ]
- },
- "p-zara-camiseta-basica-branca": {
-  "nome": "Camiseta básica branca",
-  "marca": "Zara",
-  "cheio": 4999,
-  "avista": 3999,
-  "tamanhos": [
-   "P",
-   "M",
-   "G",
-   "GG"
-  ]
- },
- "p-zara-jaqueta-bomber-preta": {
-  "nome": "Jaqueta bomber preta",
-  "marca": "Zara",
-  "cheio": 8749,
-  "avista": 6999,
-  "tamanhos": [
-   "P",
-   "M",
-   "G",
-   "GG"
-  ]
- },
- "p-tommy-hilfiger-jaqueta-azul-marinho": {
-  "nome": "Jaqueta azul-marinho",
-  "marca": "Tommy Hilfiger",
-  "cheio": 8749,
-  "avista": 6999,
-  "tamanhos": [
-   "P",
-   "M",
-   "G",
-   "GG"
-  ]
- },
- "p-tommy-hilfiger-jaqueta-preta": {
-  "nome": "Jaqueta preta",
-  "marca": "Tommy Hilfiger",
-  "cheio": 8749,
-  "avista": 6999,
-  "tamanhos": [
-   "P",
-   "M",
-   "G",
-   "GG"
-  ]
- },
- "p-lacoste-bone-lacoste-branco": {
-  "nome": "Boné Lacoste branco",
-  "marca": "Lacoste",
-  "cheio": 4999,
-  "avista": 3999,
-  "tamanhos": [
-   "Único"
-  ]
- },
- "p-lacoste-bone-lacoste-preto": {
-  "nome": "Boné Lacoste preto",
-  "marca": "Lacoste",
-  "cheio": 4999,
-  "avista": 3999,
-  "tamanhos": [
-   "Único"
-  ]
- },
- "p-lacoste-bone-lacoste-azul-marinho": {
-  "nome": "Boné Lacoste azul-marinho",
-  "marca": "Lacoste",
-  "cheio": 4999,
-  "avista": 3999,
-  "tamanhos": [
-   "Único"
-  ]
- },
- "p-lacoste-bone-lacoste-edicao-limitada-branco": {
-  "nome": "Boné Lacoste edição limitada branco",
-  "marca": "Lacoste",
-  "cheio": 4999,
-  "avista": 3999,
-  "tamanhos": [
-   "Único"
-  ]
- },
- "p-armani-exchange-bone-a|x-preto": {
-  "nome": "Boné A|X preto",
-  "marca": "Armani Exchange",
-  "cheio": 4999,
-  "avista": 3999,
-  "tamanhos": [
-   "Único"
-  ]
- },
- "p-hugo-boss-bone-boss-preto": {
-  "nome": "Boné BOSS preto",
-  "marca": "Hugo Boss",
-  "cheio": 4999,
-  "avista": 3999,
-  "tamanhos": [
-   "Único"
-  ]
- },
- "p-tommy-hilfiger-bone-tommy-hilfiger-bandeira-branco": {
-  "nome": "Boné Tommy Hilfiger bandeira branco",
-  "marca": "Tommy Hilfiger",
-  "cheio": 4999,
-  "avista": 3999,
-  "tamanhos": [
-   "Único"
-  ]
- },
- "p-tommy-hilfiger-bone-tommy-hilfiger-th-branco-e-azul-marinho": {
-  "nome": "Boné Tommy Hilfiger TH branco e azul-marinho",
-  "marca": "Tommy Hilfiger",
-  "cheio": 4999,
-  "avista": 3999,
-  "tamanhos": [
-   "Único"
-  ]
- },
- "p-nike-agasalho-nike-club-masculino-preto": {
-  "nome": "Agasalho Nike Club Masculino preto",
-  "marca": "Nike",
-  "cheio": 7500,
-  "avista": 6000,
-  "tamanhos": [
-   "P",
-   "M",
-   "G",
-   "GG",
-   "GGG"
-  ]
- },
- "p-puma-conjunto-puma-baseball-masculino-azul-marinho": {
-  "nome": "Conjunto Puma Baseball Masculino azul-marinho",
-  "marca": "Puma",
-  "cheio": 9988,
-  "avista": 7990,
-  "tamanhos": [
-   "P",
-   "M",
-   "G",
-   "GG",
-   "GGG"
-  ]
- },
- "p-nike-agasalho-nike-dri-fit-park26-infantil-preto": {
-  "nome": "Agasalho Nike Dri-FIT Park26 Infantil preto",
-  "marca": "Nike",
-  "cheio": 8738,
-  "avista": 6990,
-  "tamanhos": [
-   "P",
-   "M",
-   "G",
-   "GG",
-   "GGG"
-  ]
- },
- "p-puma-blusa-puma-half-zip-essentials-no-1-logo-preta": {
-  "nome": "Blusa Puma Half-Zip Essentials No. 1 Logo preta",
-  "marca": "Puma",
-  "cheio": 6238,
-  "avista": 4990,
-  "tamanhos": [
-   "P",
-   "M",
-   "G",
-   "GG",
-   "GGG"
-  ]
- },
- "p-nike-jaqueta-nike-club-athlete-masculina-preta": {
-  "nome": "Jaqueta Nike Club Athlete Masculina preta",
-  "marca": "Nike",
-  "cheio": 9363,
-  "avista": 7490,
-  "tamanhos": [
-   "P",
-   "M",
-   "G",
-   "GG",
-   "GGG"
-  ]
- },
- "p-puma-moletom-puma-essentials-no-1-logo-com-ziper-cinza": {
-  "nome": "Moletom Puma Essentials No. 1 Logo com zíper cinza",
-  "marca": "Puma",
-  "cheio": 7488,
-  "avista": 5990,
-  "tamanhos": [
-   "P",
-   "M",
-   "G",
-   "GG",
-   "GGG"
-  ]
- },
- "p-nike-tenis-nike-initiator-masculino-preto": {
-  "nome": "Tênis Nike Initiator Masculino preto",
-  "marca": "Nike",
-  "cheio": 9363,
-  "avista": 7490,
-  "tamanhos": [
-   "35",
-   "36",
-   "37",
-   "38",
-   "39",
-   "40",
-   "41",
-   "42",
-   "43"
-  ]
- },
- "p-nike-tenis-nike-ebernon-low-premium-masculino-branco": {
-  "nome": "Tênis Nike Ebernon Low Premium Masculino branco",
-  "marca": "Nike",
-  "cheio": 8738,
-  "avista": 6990,
-  "tamanhos": [
-   "35",
-   "36",
-   "37",
-   "38",
-   "39",
-   "40",
-   "41",
-   "42",
-   "43"
-  ]
- },
- "p-nike-tenis-nike-stratos-shift-2000-infantil-preto": {
-  "nome": "Tênis Nike Stratos Shift 2000 Infantil preto",
-  "marca": "Nike",
-  "cheio": 8113,
-  "avista": 6490,
-  "tamanhos": [
-   "35",
-   "36",
-   "37",
-   "38",
-   "39",
-   "40",
-   "41",
-   "42",
-   "43"
-  ]
- },
- "p-nike-tenis-nike-court-borough-low-recraft-junior-azul-escuro-e-preto": {
-  "nome": "Tênis Nike Court Borough Low Recraft Júnior azul-escuro e preto",
-  "marca": "Nike",
-  "cheio": 7488,
-  "avista": 5990,
-  "tamanhos": [
-   "35",
-   "36",
-   "37",
-   "38",
-   "39",
-   "40",
-   "41",
-   "42",
-   "43"
-  ]
- },
- "p-nike-tenis-nike-v5-run-masculino-prata": {
-  "nome": "Tênis Nike V5 Run Masculino prata",
-  "marca": "Nike",
-  "cheio": 9613,
-  "avista": 7690,
-  "tamanhos": [
-   "35",
-   "36",
-   "37",
-   "38",
-   "39",
-   "40",
-   "41",
-   "42",
-   "43"
-  ]
- },
- "p-nike-tenis-nike-court-vision-low-masculino-preto-e-vermelho": {
-  "nome": "Tênis Nike Court Vision Low Masculino preto e vermelho",
-  "marca": "Nike",
-  "cheio": 8238,
-  "avista": 6590,
-  "tamanhos": [
-   "35",
-   "36",
-   "37",
-   "38",
-   "39",
-   "40",
-   "41",
-   "42",
-   "43"
-  ]
- },
- "p-nike-tenis-nike-air-force-1-07-edge-masculino-preto": {
-  "nome": "Tênis Nike Air Force 1 '07 Edge Masculino preto",
-  "marca": "Nike",
-  "cheio": 9988,
-  "avista": 7990,
-  "tamanhos": [
-   "35",
-   "36",
-   "37",
-   "38",
-   "39",
-   "40",
-   "41",
-   "42",
-   "43"
-  ]
- },
- "p-nike-tenis-nike-court-vision-alta-feminino-branco": {
-  "nome": "Tênis Nike Court Vision Alta Feminino branco",
-  "marca": "Nike",
-  "cheio": 8988,
-  "avista": 7190,
-  "tamanhos": [
-   "35",
-   "36",
-   "37",
-   "38",
-   "39",
-   "40",
-   "41",
-   "42",
-   "43"
-  ]
- },
- "p-jordan-tenis-jordan-1-flight-low-masculino-preto": {
-  "nome": "Tênis Jordan 1 Flight Low Masculino preto",
-  "marca": "Jordan",
-  "cheio": 9863,
-  "avista": 7890,
-  "tamanhos": [
-   "35",
-   "36",
-   "37",
-   "38",
-   "39",
-   "40",
-   "41",
-   "42",
-   "43"
-  ]
- },
- "p-nike-tenis-nike-shox-tl-masculino-preto-e-prata": {
-  "nome": "Tênis Nike Shox TL Masculino preto e prata",
-  "marca": "Nike",
-  "cheio": 9988,
-  "avista": 7990,
-  "tamanhos": [
-   "35",
-   "36",
-   "37",
-   "38",
-   "39",
-   "40",
-   "41",
-   "42",
-   "43"
-  ]
- },
- "p-puma-tenis-puma-flexfocus-lite-modern-bdp-azul-e-branco": {
-  "nome": "Tênis Puma FlexFocus Lite Modern BDP azul e branco",
-  "marca": "Puma",
-  "cheio": 7863,
-  "avista": 6290,
-  "tamanhos": [
-   "35",
-   "36",
-   "37",
-   "38",
-   "39",
-   "40",
-   "41",
-   "42",
-   "43"
-  ]
- },
- "p-puma-tenis-puma-ca-pro-mclaren-preto": {
-  "nome": "Tênis Puma CA Pro McLaren preto",
-  "marca": "Puma",
-  "cheio": 9738,
-  "avista": 7790,
-  "tamanhos": [
-   "35",
-   "36",
-   "37",
-   "38",
-   "39",
-   "40",
-   "41",
-   "42",
-   "43"
-  ]
- },
- "p-puma-tenis-puma-shuffle-preto-e-branco": {
-  "nome": "Tênis Puma Shuffle preto e branco",
-  "marca": "Puma",
-  "cheio": 7613,
-  "avista": 6090,
-  "tamanhos": [
-   "35",
-   "36",
-   "37",
-   "38",
-   "39",
-   "40",
-   "41",
-   "42",
-   "43"
-  ]
- },
- "p-puma-tenis-puma-club-ii-unissex-preto": {
-  "nome": "Tênis Puma Club II Unissex preto",
-  "marca": "Puma",
-  "cheio": 8488,
-  "avista": 6790,
-  "tamanhos": [
-   "35",
-   "36",
-   "37",
-   "38",
-   "39",
-   "40",
-   "41",
-   "42",
-   "43"
-  ]
- }
+  "p-nike-camiseta-dri-fit-branca": {
+    "nome": "Camiseta Dri-FIT branca",
+    "marca": "Nike",
+    "cheio": 4999,
+    "avista": 3999,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ]
+  },
+  "p-nike-camiseta-dri-fit-azul-marinho": {
+    "nome": "Camiseta Dri-FIT azul-marinho",
+    "marca": "Nike",
+    "cheio": 4999,
+    "avista": 3999,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ]
+  },
+  "p-nike-camiseta-dri-fit-preta": {
+    "nome": "Camiseta Dri-FIT preta",
+    "marca": "Nike",
+    "cheio": 4999,
+    "avista": 3999,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ]
+  },
+  "p-nike-camiseta-just-do-it-branca": {
+    "nome": "Camiseta Just Do It branca",
+    "marca": "Nike",
+    "cheio": 4999,
+    "avista": 3999,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ]
+  },
+  "p-jogador-calca-jogador-destroyed-com-respingos": {
+    "nome": "Calça Jogador destroyed com respingos",
+    "marca": "Jogador",
+    "cheio": 7499,
+    "avista": 5999,
+    "tamanhos": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ]
+  },
+  "p-jogador-calca-jogador-preta-lisa": {
+    "nome": "Calça Jogador preta lisa",
+    "marca": "Jogador",
+    "cheio": 7499,
+    "avista": 5999,
+    "tamanhos": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ]
+  },
+  "p-jogador-calca-jogador-preta-com-detalhes-azuis": {
+    "nome": "Calça Jogador preta com detalhes azuis",
+    "marca": "Jogador",
+    "cheio": 7499,
+    "avista": 5999,
+    "tamanhos": [
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ]
+  },
+  "p-zara-camiseta-basica-preta": {
+    "nome": "Camiseta básica preta",
+    "marca": "Zara",
+    "cheio": 4999,
+    "avista": 3999,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ]
+  },
+  "p-zara-camiseta-basica-branca": {
+    "nome": "Camiseta básica branca",
+    "marca": "Zara",
+    "cheio": 4999,
+    "avista": 3999,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ]
+  },
+  "p-zara-jaqueta-bomber-preta": {
+    "nome": "Jaqueta bomber preta",
+    "marca": "Zara",
+    "cheio": 8749,
+    "avista": 6999,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ]
+  },
+  "p-tommy-hilfiger-jaqueta-azul-marinho": {
+    "nome": "Jaqueta azul-marinho",
+    "marca": "Tommy Hilfiger",
+    "cheio": 8749,
+    "avista": 6999,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ]
+  },
+  "p-tommy-hilfiger-jaqueta-preta": {
+    "nome": "Jaqueta preta",
+    "marca": "Tommy Hilfiger",
+    "cheio": 8749,
+    "avista": 6999,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG"
+    ]
+  },
+  "p-lacoste-bone-lacoste-branco": {
+    "nome": "Boné Lacoste branco",
+    "marca": "Lacoste",
+    "cheio": 4999,
+    "avista": 3999,
+    "tamanhos": [
+      "Único"
+    ]
+  },
+  "p-lacoste-bone-lacoste-preto": {
+    "nome": "Boné Lacoste preto",
+    "marca": "Lacoste",
+    "cheio": 4999,
+    "avista": 3999,
+    "tamanhos": [
+      "Único"
+    ]
+  },
+  "p-lacoste-bone-lacoste-azul-marinho": {
+    "nome": "Boné Lacoste azul-marinho",
+    "marca": "Lacoste",
+    "cheio": 4999,
+    "avista": 3999,
+    "tamanhos": [
+      "Único"
+    ]
+  },
+  "p-lacoste-bone-lacoste-edicao-limitada-branco": {
+    "nome": "Boné Lacoste edição limitada branco",
+    "marca": "Lacoste",
+    "cheio": 4999,
+    "avista": 3999,
+    "tamanhos": [
+      "Único"
+    ]
+  },
+  "p-armani-exchange-bone-a|x-preto": {
+    "nome": "Boné A|X preto",
+    "marca": "Armani Exchange",
+    "cheio": 4999,
+    "avista": 3999,
+    "tamanhos": [
+      "Único"
+    ]
+  },
+  "p-hugo-boss-bone-boss-preto": {
+    "nome": "Boné BOSS preto",
+    "marca": "Hugo Boss",
+    "cheio": 4999,
+    "avista": 3999,
+    "tamanhos": [
+      "Único"
+    ]
+  },
+  "p-tommy-hilfiger-bone-tommy-hilfiger-bandeira-branco": {
+    "nome": "Boné Tommy Hilfiger bandeira branco",
+    "marca": "Tommy Hilfiger",
+    "cheio": 4999,
+    "avista": 3999,
+    "tamanhos": [
+      "Único"
+    ]
+  },
+  "p-tommy-hilfiger-bone-tommy-hilfiger-th-branco-e-azul-marinho": {
+    "nome": "Boné Tommy Hilfiger TH branco e azul-marinho",
+    "marca": "Tommy Hilfiger",
+    "cheio": 4999,
+    "avista": 3999,
+    "tamanhos": [
+      "Único"
+    ]
+  },
+  "p-nike-agasalho-nike-club-masculino-preto": {
+    "nome": "Agasalho Nike Club Masculino preto",
+    "marca": "Nike",
+    "cheio": 7500,
+    "avista": 6000,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  },
+  "p-puma-conjunto-puma-baseball-masculino-azul-marinho": {
+    "nome": "Conjunto Puma Baseball Masculino azul-marinho",
+    "marca": "Puma",
+    "cheio": 9988,
+    "avista": 7990,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  },
+  "p-nike-agasalho-nike-dri-fit-park26-infantil-preto": {
+    "nome": "Agasalho Nike Dri-FIT Park26 Infantil preto",
+    "marca": "Nike",
+    "cheio": 8738,
+    "avista": 6990,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  },
+  "p-puma-blusa-puma-half-zip-essentials-no-1-logo-preta": {
+    "nome": "Blusa Puma Half-Zip Essentials No. 1 Logo preta",
+    "marca": "Puma",
+    "cheio": 6238,
+    "avista": 4990,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  },
+  "p-nike-jaqueta-nike-club-athlete-masculina-preta": {
+    "nome": "Jaqueta Nike Club Athlete Masculina preta",
+    "marca": "Nike",
+    "cheio": 9363,
+    "avista": 7490,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  },
+  "p-puma-moletom-puma-essentials-no-1-logo-com-ziper-cinza": {
+    "nome": "Moletom Puma Essentials No. 1 Logo com zíper cinza",
+    "marca": "Puma",
+    "cheio": 7488,
+    "avista": 5990,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  },
+  "p-nike-tenis-nike-initiator-masculino-preto": {
+    "nome": "Tênis Nike Initiator Masculino preto",
+    "marca": "Nike",
+    "cheio": 9363,
+    "avista": 7490,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ]
+  },
+  "p-nike-tenis-nike-ebernon-low-premium-masculino-branco": {
+    "nome": "Tênis Nike Ebernon Low Premium Masculino branco",
+    "marca": "Nike",
+    "cheio": 8738,
+    "avista": 6990,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ]
+  },
+  "p-nike-tenis-nike-stratos-shift-2000-infantil-preto": {
+    "nome": "Tênis Nike Stratos Shift 2000 Infantil preto",
+    "marca": "Nike",
+    "cheio": 8113,
+    "avista": 6490,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ]
+  },
+  "p-nike-tenis-nike-court-borough-low-recraft-junior-azul-escuro-e-preto": {
+    "nome": "Tênis Nike Court Borough Low Recraft Júnior azul-escuro e preto",
+    "marca": "Nike",
+    "cheio": 7488,
+    "avista": 5990,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ]
+  },
+  "p-nike-tenis-nike-v5-run-masculino-prata": {
+    "nome": "Tênis Nike V5 Run Masculino prata",
+    "marca": "Nike",
+    "cheio": 9613,
+    "avista": 7690,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ]
+  },
+  "p-nike-tenis-nike-court-vision-low-masculino-preto-e-vermelho": {
+    "nome": "Tênis Nike Court Vision Low Masculino preto e vermelho",
+    "marca": "Nike",
+    "cheio": 8238,
+    "avista": 6590,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ]
+  },
+  "p-nike-tenis-nike-air-force-1-07-edge-masculino-preto": {
+    "nome": "Tênis Nike Air Force 1 '07 Edge Masculino preto",
+    "marca": "Nike",
+    "cheio": 9988,
+    "avista": 7990,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ]
+  },
+  "p-nike-tenis-nike-court-vision-alta-feminino-branco": {
+    "nome": "Tênis Nike Court Vision Alta Feminino branco",
+    "marca": "Nike",
+    "cheio": 8988,
+    "avista": 7190,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ]
+  },
+  "p-jordan-tenis-jordan-1-flight-low-masculino-preto": {
+    "nome": "Tênis Jordan 1 Flight Low Masculino preto",
+    "marca": "Jordan",
+    "cheio": 9863,
+    "avista": 7890,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ]
+  },
+  "p-nike-tenis-nike-shox-tl-masculino-preto-e-prata": {
+    "nome": "Tênis Nike Shox TL Masculino preto e prata",
+    "marca": "Nike",
+    "cheio": 9988,
+    "avista": 7990,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ]
+  },
+  "p-puma-tenis-puma-flexfocus-lite-modern-bdp-azul-e-branco": {
+    "nome": "Tênis Puma FlexFocus Lite Modern BDP azul e branco",
+    "marca": "Puma",
+    "cheio": 7863,
+    "avista": 6290,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ]
+  },
+  "p-puma-tenis-puma-ca-pro-mclaren-preto": {
+    "nome": "Tênis Puma CA Pro McLaren preto",
+    "marca": "Puma",
+    "cheio": 9738,
+    "avista": 7790,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ]
+  },
+  "p-puma-tenis-puma-shuffle-preto-e-branco": {
+    "nome": "Tênis Puma Shuffle preto e branco",
+    "marca": "Puma",
+    "cheio": 7613,
+    "avista": 6090,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ]
+  },
+  "p-puma-tenis-puma-club-ii-unissex-preto": {
+    "nome": "Tênis Puma Club II Unissex preto",
+    "marca": "Puma",
+    "cheio": 8488,
+    "avista": 6790,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ]
+  },
+  "p-nike-jaqueta-nike-club-masculina-preta": {
+    "nome": "Jaqueta Nike Club Masculina preta",
+    "marca": "Nike",
+    "cheio": 8613,
+    "avista": 6890,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  },
+  "p-nike-agasalho-nike-sportswear-infantil-preto": {
+    "nome": "Agasalho Nike Sportswear Infantil preto",
+    "marca": "Nike",
+    "cheio": 9363,
+    "avista": 7490,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  },
+  "p-nike-blusao-nike-sportswear-club-masculino-preto": {
+    "nome": "Blusão Nike Sportswear Club Masculino preto",
+    "marca": "Nike",
+    "cheio": 7238,
+    "avista": 5790,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  },
+  "p-nike-jaqueta-nike-club-masculina-verde": {
+    "nome": "Jaqueta Nike Club Masculina verde",
+    "marca": "Nike",
+    "cheio": 8613,
+    "avista": 6890,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  },
+  "p-jordan-camiseta-jordan-jumpman-masculina-vermelha": {
+    "nome": "Camiseta Jordan Jumpman Masculina vermelha",
+    "marca": "Jordan",
+    "cheio": 4988,
+    "avista": 3990,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  },
+  "p-nike-camiseta-corinthians-nike-crest-masculina-branca": {
+    "nome": "Camiseta Corinthians Nike Crest Masculina branca",
+    "marca": "Nike",
+    "cheio": 5738,
+    "avista": 4590,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  },
+  "p-nike-camiseta-dri-fit-nike-park-masculina-preta": {
+    "nome": "Camiseta Dri-FIT Nike Park Masculina preta",
+    "marca": "Nike",
+    "cheio": 4363,
+    "avista": 3490,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  },
+  "p-nike-camiseta-nike-sportswear-icon-futura-masculina-preta": {
+    "nome": "Camiseta Nike Sportswear Icon Futura Masculina preta",
+    "marca": "Nike",
+    "cheio": 4613,
+    "avista": 3690,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  },
+  "p-nike-camiseta-nike-sb-masculina-preta": {
+    "nome": "Camiseta Nike SB Masculina preta",
+    "marca": "Nike",
+    "cheio": 4863,
+    "avista": 3890,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  },
+  "p-nike-camiseta-nike-sportswear-club-masculina-preta": {
+    "nome": "Camiseta Nike Sportswear Club Masculina preta",
+    "marca": "Nike",
+    "cheio": 4113,
+    "avista": 3290,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  },
+  "p-nike-camiseta-corinthians-nike-2026-pre-jogo-infantil-preta": {
+    "nome": "Camiseta Corinthians Nike 2026 Pré-Jogo Infantil preta",
+    "marca": "Nike",
+    "cheio": 6238,
+    "avista": 4990,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  },
+  "p-nike-jaqueta-nike-park-fleece-masculina-preta": {
+    "nome": "Jaqueta Nike Park Fleece Masculina preta",
+    "marca": "Nike",
+    "cheio": 8738,
+    "avista": 6990,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  },
+  "p-nike-agasalho-dri-fit-nike-park26-masculino-azul": {
+    "nome": "Agasalho Dri-FIT Nike Park26 Masculino azul",
+    "marca": "Nike",
+    "cheio": 9863,
+    "avista": 7890,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  },
+  "p-jordan-blusao-jordan-brooklyn-masculino-preto": {
+    "nome": "Blusão Jordan Brooklyn Masculino preto",
+    "marca": "Jordan",
+    "cheio": 8113,
+    "avista": 6490,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  },
+  "p-nike-jaqueta-nike-uv-repel-miler-masculina-preta": {
+    "nome": "Jaqueta Nike UV Repel Miler Masculina preta",
+    "marca": "Nike",
+    "cheio": 8988,
+    "avista": 7190,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  },
+  "p-jordan-blusao-jordan-brooklyn-labor-masculino-cinza": {
+    "nome": "Blusão Jordan Brooklyn Labor Masculino cinza",
+    "marca": "Jordan",
+    "cheio": 8363,
+    "avista": 6690,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  },
+  "p-nike-blusao-nike-standard-fleece-feminino-azul": {
+    "nome": "Blusão Nike Standard Fleece Feminino azul",
+    "marca": "Nike",
+    "cheio": 7363,
+    "avista": 5890,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  },
+  "p-nike-tenis-nike-initiator-masculino-preto-394055-009": {
+    "nome": "Tênis Nike Initiator Masculino preto (394055-009)",
+    "marca": "Nike",
+    "cheio": 9363,
+    "avista": 7490,
+    "tamanhos": [
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ]
+  },
+  "p-nike-camiseta-corinthians-nike-crest-masculina-preta": {
+    "nome": "Camiseta Corinthians Nike Crest Masculina preta",
+    "marca": "Nike",
+    "cheio": 5738,
+    "avista": 4590,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  },
+  "p-nike-blusao-nike-club-hoodie-masculino-branco": {
+    "nome": "Blusão Nike Club Hoodie Masculino branco",
+    "marca": "Nike",
+    "cheio": 8363,
+    "avista": 6690,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  },
+  "p-nike-jaqueta-corinthians-nike-sportswear-club-fleece-masculino-branca": {
+    "nome": "Jaqueta Corinthians Nike Sportswear Club Fleece Masculino branca",
+    "marca": "Nike",
+    "cheio": 9738,
+    "avista": 7790,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ]
+  }
 }
