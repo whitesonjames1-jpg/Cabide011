@@ -307,7 +307,7 @@ header>div{justify-content:flex-end}#menu{order:-1;margin-right:auto}
 <p id="tempo" role="status"></p>
 <textarea readonly id="cod" aria-label="Pix copia e cola" hidden></textarea>
 <p><button class="go" id="cp">Copiar código Pix</button></p>
-<p><button type="button" id="copiarPedido">Copiar dados do pedido</button></p><p id="zap" class="helper"></p>
+<p><button type="button" id="registroPedido">Registrar referência do pedido (opcional)</button></p><p id="registroStatus" class="helper" role="status"></p><p><button type="button" id="copiarPedido">Copiar dados do pedido</button></p><p id="zap" class="helper"></p>
 <p><button type="button" id="voltarPix">Voltar aos dados</button></p>
 </div><button class="go" id="novo" hidden>Gerar novo código</button>
 </div>
@@ -482,7 +482,8 @@ $("dados").onsubmit=e=>{e.preventDefault();confere();if(!$("dados").reportValidi
 function pagamento(){vai(4);$("pixValor").textContent=R(somaPix());$("cod").hidden=true;$("copiarPedido").textContent="Copiar dados do pedido";$("ativo").hidden=false;$("novo").hidden=true;$("cp").textContent="Copiar código";
 const c=codigoPix(somaPix());$("cod").value=c;$("qr").innerHTML="";
 if(window.QRCode)new QRCode($("qr"),{text:c,width:260,height:260,correctLevel:QRCode.CorrectLevel.M});else $("qr").textContent="QR code indisponível. Use o código abaixo.";
-const v=id=>$(id).value.trim(),msg=`Pedido de ${v("cli")}\n${cart.map(c=>`- ${PRODUTOS[c.i][0]} ${PRODUTOS[c.i][1]} (${c.t}) — ${c.brinde?"BRINDE R$ 0,00":R(precoItem(c)/100)}${c.grupo?" | "+COMBOS[c.tipo].titulo+" ("+COMBOS[c.tipo].off+"% OFF) "+c.grupo:""}`).join("\n")}\nTotal no Pix: ${R(somaPix())}\nCelular: ${v("tel")}\nE-mail: ${v("mail")}\nCPF: ${v("cpf")}\nEndereço: ${v("rua")}, ${v("num")}, ${v("bairro")}, ${v("uf")}, CEP ${v("cep")}${v("complemento")?", Complemento: "+v("complemento"):""}`;
+const v=id=>$(id).value.trim();let msg=`Pedido de ${v("cli")}\n${cart.map(c=>`- ${PRODUTOS[c.i][0]} ${PRODUTOS[c.i][1]} (${c.t}) — ${c.brinde?"BRINDE R$ 0,00":R(precoItem(c)/100)}${c.grupo?" | "+COMBOS[c.tipo].titulo+" ("+COMBOS[c.tipo].off+"% OFF) "+c.grupo:""}`).join("\n")}\nTotal no Pix: ${R(somaPix())}\nCelular: ${v("tel")}\nE-mail: ${v("mail")}\nCPF: ${v("cpf")}\nEndereço: ${v("rua")}, ${v("num")}, ${v("bairro")}, ${v("uf")}, CEP ${v("cep")}${v("complemento")?", Complemento: "+v("complemento"):""}`;
+const registro=$("registroPedido"),regStatus=$("registroStatus");registro.disabled=false;regStatus.textContent="O registro salva apenas itens, valor e referência; não confirma o pagamento.";let registroId=null;registro.onclick=async()=>{registro.disabled=true;try{if(!registroId)registroId="c011-"+Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,"0")).join("");const r=await fetch("/api/registro",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:registroId,itens:cart.map(({i,t,grupo,tipo,brinde})=>({i,t,grupo,tipo,brinde}))})});const j=await r.json();if(!r.ok)throw Error();regStatus.textContent="Referência: "+j.id+" — aguardando conferência.";msg+="\nReferência: "+j.id;if(LOJA.whatsapp){const a=$("zap").querySelector("a");if(a)a.href="https://wa.me/"+LOJA.whatsapp+"?text="+encodeURIComponent(msg)}}catch{regStatus.textContent="Não foi possível registrar. O checkout Pix continua disponível.";registro.disabled=false;}};
 $("copiarPedido").onclick=async()=>{try{await navigator.clipboard.writeText(msg);$("copiarPedido").textContent="Dados copiados"}catch(e){$("copiarPedido").textContent="Não foi possível copiar. Confira os dados antes de pagar."}};
  $("zap").innerHTML=LOJA.whatsapp?`<a target="_blank" rel="noopener" style="color:inherit" href="https://wa.me/${LOJA.whatsapp}?text=${encodeURIComponent(msg)}">Enviar pedido no WhatsApp</a>`:"";
 $("tempo").textContent="Pix de "+R(somaPix())+". Confira o recebedor no aplicativo do banco antes de pagar.";
@@ -520,5 +521,6 @@ $("grid").onclick=e=>{const b=e.target.closest(".thumbs button");if(!b)return;co
 OFERTAS.unshift([NOVOS_CALCADOS,"tenis","Seu próximo tênis está aqui."],[NOVOS,"camisas","Nike Dri-FIT em três cores."]);
 iniciarPromos();slide(0);rota();
 </script>
+<script src="/assistente-loja.js" defer></script>
 </body>
 </html>
