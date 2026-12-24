@@ -217,5 +217,18 @@
   "tamanhos": [
    "Único"
   ]
+ },
+ "p-nike-agasalho-nike-club-masculino-preto": {
+  "nome": "Agasalho Nike Club Masculino preto",
+  "marca": "Nike",
+  "cheio": 7500,
+  "avista": 6000,
+  "tamanhos": [
+   "P",
+   "M",
+   "G",
+   "GG",
+   "GGG"
+  ]
  }
 }

@@ -141,7 +141,7 @@ let cart=[];
 $("nome").textContent=LOJA.nome;
 function lista(cat){
 $("grid").innerHTML=PRODUTOS.map((p,i)=>p[2]!=cat?"":`<div class="p"><div class="ft">${p[5]?`<img src="${p[5]}" alt="${p[0]}">`:"Sua foto aqui"}</div><h3>${p[0]}<br><small>${p[1]}</small></h3><span class="pr">${R(p[6])} no Pix</span><small>ou ${R(p[3])}</small><select id="t${i}" aria-label="Tamanho">${p[4].split(" ").map(t=>`<option>${t}</option>`).join("")}</select><button class="go" data-add="${i}">Adicionar</button></div>`).join("")}
-const CATS={camisas:"Camisas",jaquetas:"Jaquetas",tenis:"Tênis e chinelos",bones:"Bonés",calcas:"Calças",bermudas:"Bermudas",meias:"Meias"};
+const CATS={camisas:"Camisas",jaquetas:"Jaquetas",tenis:"Tênis e chinelos",bones:"Bonés",calcas:"Calças",bermudas:"Bermudas",meias:"Meias",conjuntos:"Conjuntos"};
 $("links").innerHTML=[["inicio","Início"],...Object.entries(CATS)].map(([h,n])=>`<a href="#${h}">${n}</a>`).join("");
 $("menu").onclick=$("comprar").onclick=()=>$("nav").showModal();$("xnav").onclick=()=>$("nav").close();$("links").onclick=()=>$("nav").close();
 function rota(){const c=CATS[location.hash.slice(1)];const k=location.hash=="#carrinho";$("home").hidden=!!c||k;$("cx").hidden=!k;document.body.className=c||k?"":"inicio";carrinho();$("cat").hidden=!c;if(c){$("ct").textContent=c;lista(c)}scrollTo(0,0)}
@@ -176,6 +176,9 @@ PRODUTOS.push(["Tênis monograma preto e branco", "Louis Vuitton", "Tênis e chi
 PRODUTOS.push(["Tênis floral branco e azul", "Louis Vuitton", "Tênis e chinelos", 142.9, "38 39 40 41 42",FOTO_CALCADO["lv4.webp"],114.32,[FOTO_CALCADO["lv4.webp"],FOTO_CALCADO["lv5.webp"]],"Louis Vuitton • calçados"]);
 PRODUTOS.push(["Tênis preto com cadarço branco", "Louis Vuitton", "Tênis e chinelos", 134.9, "38 39 40 41 42",FOTO_CALCADO["lv6.webp"],107.92,[FOTO_CALCADO["lv6.webp"],FOTO_CALCADO["lv7.webp"]],"Louis Vuitton • calçados"]);
 PRODUTOS.push(["Chinelo slide preto", "Louis Vuitton", "Tênis e chinelos", 99.9, "38 39 40 41 42",FOTO_CALCADO["lvv.webp"],79.92,[FOTO_CALCADO["lvv.webp"],FOTO_CALCADO["lvvv.webp"]],"Chinelos"]);
+
+// Agasalho Nike Club (modelo HV1444-010)
+PRODUTOS.push(["Agasalho Nike Club Masculino preto","Nike","Conjuntos",75,"P M G GG GGG","https://imgnike-a.akamaihd.net/768x768/061619IDA2.jpg",60,["https://imgnike-a.akamaihd.net/768x768/061619IDA2.jpg","https://imgnike-a.akamaihd.net/1920x1920/061619IDA3.jpg","https://imgnike-a.akamaihd.net/1920x1920/061619IDA4.jpg","https://imgnike-a.akamaihd.net/1920x1920/061619IDA5.jpg","https://imgnike-a.akamaihd.net/1920x1920/061619IDA6.jpg","https://imgnike-a.akamaihd.net/1920x1920/061619IDA7.jpg","https://imgnike-a.akamaihd.net/1920x1920/061619IDA8.jpg"],"Nike Club • Preto","Conjunto casual preto com jaqueta de zíper e calça, de caimento confortável, com bolsos e acabamento elástico."]);
 
 // Promoções. Os preços são calculados em centavos e os descontos não acumulam.
 const CAMISETAS=PRODUTOS.map((p,i)=>i).filter(i=>/^Camiseta/i.test(PRODUTOS[i][0]));

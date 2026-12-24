@@ -523,5 +523,21 @@
       "42"
     ],
     "esgotado": false
+  },
+  {
+    "id": 35,
+    "nome": "Agasalho Nike Club Masculino preto",
+    "marca": "Nike",
+    "categoria": "Conjuntos",
+    "cheio": 7500,
+    "pix": 6000,
+    "tamanhos": [
+      "P",
+      "M",
+      "G",
+      "GG",
+      "GGG"
+    ],
+    "esgotado": false
   }
 ]
