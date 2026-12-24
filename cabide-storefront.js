@@ -53,18 +53,21 @@ rota();
  let session=null,lastCart=getCart(),lastPage=null;
  function identify(){try{let s=sessionStorage.getItem(sessionKey);if(!/^v-[a-f0-9]{32}$/.test(s||"")){s="v-"+crypto.randomUUID().replace(/-/g,"");sessionStorage.setItem(sessionKey,s);}return s;}catch{return "v-"+crypto.randomUUID().replace(/-/g,"")}}
  function track(event,extra={}){if(getChoice()!=="yes")return;session=session||identify();fetch("/api/atividade",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({session,event,page:page(),...extra}),keepalive:true}).catch(()=>{});}
- function visit(){const p=page();if(lastPage===p)return;lastPage=p;track("visita");if(p==="carrinho")track("carrinho",{count:getCart().length});}
+ function visit(){if(getChoice()!=="yes")return;const p=page();if(lastPage===p)return;lastPage=p;track("visita");if(p==="carrinho")track("carrinho",{count:getCart().length});}
  function compareCart(){const next=getCart();let a=[...lastCart],b=[...next];for(const i of a.slice()){const j=b.indexOf(i);if(j>=0){b.splice(j,1);a.splice(a.indexOf(i),1);}}for(const i of b)track("adicionou",{product:i,count:next.length});for(const i of a)track("removeu",{product:i,count:next.length});lastCart=next;}
  const box=document.createElement("aside");
  box.setAttribute("aria-label","Preferências de privacidade");box.style.cssText="position:fixed;bottom:16px;left:16px;right:16px;margin:auto;max-width:560px;background:#fffdf9;color:#24251e;padding:18px;border:1px solid #d4cbbd;border-radius:14px;box-shadow:0 8px 32px #0003;z-index:9999;display:none;font:14px system-ui";
  const title=document.createElement("strong");title.textContent="Sua privacidade";
- const message=document.createElement("p");message.textContent="Podemos usar métricas opcionais de navegação para melhorar a loja? Registramos páginas, produtos e etapas de compra em uma sessão sem nome, por até 7 dias. Não registramos dados digitados nem cartões. Recusar não impede comprar.";
+ const message=document.createElement("p");message.textContent="Podemos usar métricas opcionais de navegação para melhorar a loja? Registramos páginas, produtos e etapas de compra em sessões sem nome por até 7 dias e totais diários por até 30 dias. Também contamos sessões recentes enquanto a página está visível. Não registramos IPs nas métricas, dados digitados nem cartões. Recusar não impede comprar.";
  const row=document.createElement("div");row.style.cssText="display:flex;flex-wrap:wrap;gap:8px";
  for(const [v,t] of [["no","Recusar"],["yes","Aceitar métricas"]]){const b=document.createElement("button");b.type="button";b.textContent=t;b.style.cssText="padding:10px 16px;border-radius:8px;border:1px solid #1b352a;background:"+(v==="yes"?"#1b352a;color:white":"#fff;color:#1b352a");b.onclick=()=>{try{localStorage.setItem(key,v);if(v==="no"){sessionStorage.removeItem(sessionKey);session=null;}else{lastPage=null;lastCart=getCart();visit();}}catch{}box.style.display="none";};row.append(b);}
  box.append(title,message,row);document.body.append(box);
  const preference=document.createElement("button");preference.type="button";preference.textContent="Preferências de privacidade";preference.style.cssText="display:block;margin:10px auto;border:0;background:transparent;color:inherit;text-decoration:underline;font:inherit";preference.onclick=()=>{box.style.display="block";};document.querySelector("footer")?.append(preference);
  if(getChoice()===null)box.style.display="block";else visit();
  addEventListener("hashchange",visit);
+ function presence(){if(document.visibilityState==="visible")track("presenca");}
+ document.addEventListener("visibilitychange",presence);
+ setInterval(presence,45000);
  document.addEventListener("click",e=>{
   const el=e.target.closest("button");if(!el)return;
   if(el.hasAttribute("data-quick"))track("produto",{product:Number(el.dataset.quick)});
