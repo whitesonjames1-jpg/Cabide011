@@ -3,6 +3,7 @@ const {prefix,mode,decryptCustomer,MPID}=require("../lib/mercadopago");
 const manual=["aguardando_conferencia","confirmado_manualmente","enviado","cancelado"];
 module.exports=async(req,res)=>{
  res.setHeader("Cache-Control","no-store");
+ if(req.query?.view==="marketing")return require("../lib/marketing-handler")(req,res);
  if(!authorized(req))return res.status(401).json({erro:"Acesso administrativo não autorizado"});
  try{
  const test=mode()==="test";
