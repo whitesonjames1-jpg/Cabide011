@@ -1,0 +1,8 @@
+"use strict";
+const {test}=require("node:test"),assert=require("node:assert/strict");
+const m=require("../lib/marketing"),handler=require("../api/marketing");
+test("invalid targets and unknown campaigns fail closed",()=>{assert.equal(m.plan("loja","x"),null);assert.equal(m.plan("constructor","facebook"),null);assert.equal(m.plan("produto","facebook","invalid"),null);});
+test("local draft has factual copy and organic tracking link",async()=>{const d=await m.createDraft({headers:{}},"loja","facebook");assert.equal(d.mode,"modelo local");assert.match(d.caption,/cabide011\.vercel\.app/);assert.match(d.link,/utm_source=facebook/);});
+test("approval, supported network, future time and image required",()=>{const now=Date.now(),b={approved:true,platform:"instagram",caption:"Confira os produtos da loja",scheduled:new Date(now+3600000).toISOString(),image:"data:image/jpeg;base64,"+Buffer.concat([Buffer.from([255,216]),Buffer.alloc(100),Buffer.from([255,217])]).toString("base64")};assert.ok(m.validateSubmission(b,now));for(const x of [{approved:false},{platform:"x"},{scheduled:new Date(now).toISOString()},{image:"data:image/jpeg;base64,AA=="}])assert.equal(m.validateSubmission({...b,...x},now),null);});
+test("no token cannot access marketing endpoint",async()=>{let status,body;const res={setHeader(){},status(s){status=s;return this},json(b){body=b;return b}};await handler({headers:{},method:"GET"},res);assert.equal(status,401);assert.ok(body.erro);});
+test("sending disabled without explicit production configuration",async()=>{assert.equal(m.publishEnabled(),false);await assert.rejects(m.schedule({}),/Envio desligado/);});
