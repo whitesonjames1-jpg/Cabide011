@@ -45,5 +45,15 @@
       "path": "/api/mp-reconcile",
       "schedule": "0 12 * * *"
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/terms",
+      "destination": "/cortaessa-terms.html"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/cortaessa-privacy.html"
+    }
   ]
 }
