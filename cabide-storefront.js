@@ -18,7 +18,7 @@ const filterSearch=()=>norm(by("catalogQuery").value.trim());
 function filterOptions(){const list=categoryItems(),brand=by("filterBrand"),size=by("filterSize"),brands=[...new Set(list.map(({p})=>p[1]))].sort((a,b)=>a.localeCompare(b,"pt-BR")),sizes=[...new Set(list.flatMap(({p})=>p[4].split(" ")))];brand.innerHTML='<option value="">Todas</option>'+brands.map(b=>'<option value="'+esc(b)+'">'+esc(b)+'</option>').join("");size.innerHTML='<option value="">Todos</option>'+sizes.map(t=>'<option value="'+esc(t)+'">'+esc(t)+'</option>').join("")}
 function renderCatalog(){const q=filterSearch(),brand=by("filterBrand").value,size=by("filterSize").value,order=by("sortProducts").value;let list=categoryItems().filter(({p})=>(!q||q.split(/\s+/).every(w=>norm([p[0],p[1],p[2],p[8]].join(" ")).includes(w)))&&(!brand||p[1]===brand)&&(!size||p[4].split(" ").includes(size)));if(order==="low")list.sort((a,b)=>a.p[6]-b.p[6]);else if(order==="high")list.sort((a,b)=>b.p[6]-a.p[6]);else if(order==="az")list.sort((a,b)=>a.p[0].localeCompare(b.p[0],"pt-BR"));else list.sort((a,b)=>Number(!!b.p[5])-Number(!!a.p[5])||a.i-b.i);by("grid").innerHTML=list.map(({p,i})=>card(p,i)).join("");by("productCount").textContent=list.length+" "+(list.length===1?"produto":"produtos")+(q?' para “'+by("catalogQuery").value.trim()+'”':'');by("emptyCatalog").hidden=list.length!==0;by("grid").hidden=list.length===0;}
 function clearFilters(){by("catalogQuery").value="";by("filterBrand").value="";by("filterSize").value="";by("sortProducts").value="featured";renderCatalog();}
-function updateNav(active){document.querySelectorAll(".desktop-nav a,#catalogTabs a").forEach(a=>{if(a.getAttribute("href")==="#"+active&&a.id!=="navOfertas")a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});}
+function updateNav(active){document.querySelectorAll(".desktop-nav a,#catalogTabs a").forEach(a=>{if((a.getAttribute("href")==="#"+active||a.dataset.seoCategory===active)&&a.id!=="navOfertas")a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});}
 const oldRoute=rota;removeEventListener("hashchange",oldRoute);
 rota=()=>{const k=location.hash.slice(1),isCat=k==="catalogo"||Object.hasOwn(CATS,k),isCart=k==="carrinho";by("home").hidden=isCat||isCart;by("cat").hidden=!isCat;by("cx").hidden=!isCart;document.body.className=isCat?"catalog-page":isCart?"cart-page":"inicio";carrinho();if(isCat){current=k;by("ct").textContent=k==="catalogo"?"Todos os produtos":CATS[k];by("catalogCrumb").textContent=k==="catalogo"?"Catálogo":CATS[k];by("catalogQuery").value=pending??"";pending=null;filterOptions();by("sortProducts").value="featured";renderCatalog();}updateNav(isCat?k:"");window.scrollTo(0,0);};
 addEventListener("hashchange",rota);
@@ -41,7 +41,22 @@ document.addEventListener("click",e=>{const q=e.target.closest("[data-quick]");i
 function jump(id){if(location.hash&&location.hash!=="#inicio"){location.hash="inicio";setTimeout(()=>by(id).scrollIntoView({behavior:"smooth"}),130);}else by(id).scrollIntoView({behavior:"smooth"});}
 by("navOfertas").onclick=e=>{e.preventDefault();jump("ofertasNatal")};by("footerAjuda").onclick=e=>{e.preventDefault();jump("ajuda")};by("footerChat").onclick=()=>{const host=document.querySelector("#c011-assistente")||Array.from(document.querySelectorAll("aside")).find(x=>x.shadowRoot?.querySelector("#open"));const b=host?.shadowRoot?.querySelector("#open");if(b&&b.getAttribute("aria-expanded")!=="true")b.click();};
 [search,product,by("nav")].forEach(d=>{d.addEventListener("click",e=>{if(e.target!==d)return;const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();});});
+// Links rastreáveis apontam para páginas reais; numa sessão de compra, mantenha o carrinho atual.
+document.addEventListener("click",e=>{
+  const a=e.target.closest("a[data-seo-category]");
+  if(!a||e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+  const k=a.dataset.seoCategory;
+  if(!Object.hasOwn(CATS,k))return;
+  e.preventDefault();location.hash=k;
+});
 rota();
+// Entrada de pesquisa: abrir exatamente o produto escolhido, sem iniciar cobrança.
+const query=new URLSearchParams(location.search);
+const selectedName=query.get("produto"),selectedBrand=query.get("marca");
+if(selectedName&&selectedBrand){
+  const i=PRODUTOS.findIndex(p=>p[0]===selectedName&&p[1]===selectedBrand&&p[5]);
+  if(i>=0)openProduct(i);
+}
 })();
 // Métricas opcionais: sem gravação de formulários, IP, identificação real ou pesquisa digitada.
 (()=>{

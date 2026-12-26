@@ -4,7 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Cabide 011: roupas, tênis e bonés</title>
-<meta name="description" content="Cabide 011. Roupas, tênis e bonés: descubra os combos especiais de Natal e economize no Pix.">
+<meta name="description" content="Explore roupas, tênis, bonés, jaquetas e conjuntos na Cabide 011. Compare cores, tamanhos e preços do catálogo.">
+<link rel="canonical" href="https://cabide011.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cabide 011 | Roupas, tênis e bonés">
+<meta property="og:description" content="Explore o catálogo de roupas, tênis e acessórios da Cabide 011.">
+<meta property="og:url" content="https://cabide011.vercel.app/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/cabide-storefront.css">
 </head>
@@ -15,7 +20,7 @@
   <div class="header-inner">
     <button id="menu" class="menu-button" aria-label="Abrir categorias"><span aria-hidden="true">☰</span></button>
     <a class="brand" href="#inicio" aria-label="Cabide 011, início"><span class="brand-mark">C<span>011</span></span><span id="nome"></span></a>
-    <nav class="desktop-nav" aria-label="Navegação principal"><a href="#catalogo">Tudo</a><a href="#tenis">Tênis</a><a href="#camisas">Camisetas</a><a href="#bones">Bonés</a><a href="#jaquetas">Jaquetas</a><a href="#calcas">Calças</a><a href="#inicio" id="navOfertas">Ofertas</a></nav>
+    <nav class="desktop-nav" aria-label="Navegação principal"><a href="#catalogo">Tudo</a><a href="/tenis/" data-seo-category="tenis">Tênis</a><a href="/camisetas/" data-seo-category="camisas">Camisetas</a><a href="#bones">Bonés</a><a href="/jaquetas/" data-seo-category="jaquetas">Jaquetas</a><a href="/calcas/" data-seo-category="calcas">Calças</a><a href="#inicio" id="navOfertas">Ofertas</a></nav>
     <div class="header-actions"><button id="searchOpen" aria-label="Pesquisar produtos"><span class="search-icon" aria-hidden="true"></span><span class="desktop-label">Buscar</span></button><button id="abrir" class="cart-button">Carrinho (0)</button></div>
   </div>
 </header>
@@ -36,7 +41,7 @@
   </section>
   <div class="service-strip"><div><span aria-hidden="true">✦</span><strong>Frete incluído</strong></div><div><span aria-hidden="true">◈</span><strong>Descontos no Pix</strong></div><div><span aria-hidden="true">↗</span><strong>Escolha seu combo</strong></div></div>
   <section class="shop-categories"><div class="section-head"><div><p class="eyebrow">CATÁLOGO</p><h2>Encontre seu estilo.</h2></div><a class="section-link" href="#catalogo">Ver todos os produtos <span>↗</span></a></div><div class="quatro" id="tiles"></div></section>
-  <section class="shoe-showcase" aria-label="Vitrine de tênis"><div class="show-head"><div><p class="eyebrow">ESCOLHA O SEU BRINDE</p><h2>Tênis em destaque.</h2><p class="section-description">Explore os modelos participantes da promoção ou compre a sua peça avulsa.</p></div><div class="show-nav"><button id="shoePrev" aria-label="Tênis anteriores">‹</button><button id="shoePause" aria-pressed="false">Pausar</button><button id="shoeNext" aria-label="Mais tênis">›</button></div></div><div class="shoe-rail" id="shoeRail" tabindex="0" aria-label="Modelos de tênis"></div><a href="#tenis" class="section-link rail-all">Ver todos os tênis ↗</a></section>
+  <section class="shoe-showcase" aria-label="Vitrine de tênis"><div class="show-head"><div><p class="eyebrow">ESCOLHA O SEU BRINDE</p><h2>Tênis em destaque.</h2><p class="section-description">Explore os modelos participantes da promoção ou compre a sua peça avulsa.</p></div><div class="show-nav"><button id="shoePrev" aria-label="Tênis anteriores">‹</button><button id="shoePause" aria-pressed="false">Pausar</button><button id="shoeNext" aria-label="Mais tênis">›</button></div></div><div class="shoe-rail" id="shoeRail" tabindex="0" aria-label="Modelos de tênis"></div><a href="/tenis/" data-seo-category="tenis" class="section-link rail-all">Ver todos os tênis ↗</a></section>
   <section class="other-deals" id="maisOfertas"><div class="section-head"><div><p class="eyebrow">OFERTAS DE FIM DE ANO</p><h2>Mais estilo. Menos gasto.</h2></div><p class="section-description">Combos com desconto no Pix.</p></div><div class="deal-cards">
     <div class="deal-card" data-deal="camisas"><div class="deal-text"><p class="eyebrow">DUPLA DE CAMISETAS</p><b>30<span>%</span></b><h3>OFF NO PIX</h3><p>Escolha dois modelos e tamanhos.</p><button class="go" id="montar2" aria-expanded="false" aria-controls="builder-other">Montar dupla ↗</button></div><div class="deal-photo" id="dealShirt" aria-hidden="true"></div></div>
     <div class="deal-card" data-deal="tenis"><div class="deal-text"><p class="eyebrow">DUPLA DE TÊNIS</p><b>25<span>%</span></b><h3>OFF NO PIX</h3><p>Combine dois pares à sua escolha.</p><button class="go" id="montarTenis" aria-expanded="false" aria-controls="builder-other">Escolher tênis ↗</button></div><div class="deal-photo" id="dealShoe" aria-hidden="true"></div></div>
@@ -92,7 +97,7 @@
 <p><button id="fechar">Continuar comprando</button></p>
 </section>
 </main>
-<footer class="store-footer"><div class="footer-top"><div><a class="footer-brand" href="#inicio">CABIDE<span>011</span></a><p>Roupas, tênis e bonés.</p></div><div><h3>Comprar</h3><a href="#catalogo">Todos os produtos</a><a href="#tenis">Tênis</a><a href="#camisas">Camisetas</a><a href="#bones">Bonés</a></div><div><h3>Atendimento</h3><a href="#inicio" id="footerAjuda">Dúvidas frequentes</a><a href="#carrinho">Seu carrinho</a><button id="footerChat">Fale com o assistente</button></div></div><div class="footer-bottom"><span>Cabide 011</span><span>Revenda independente. As marcas citadas pertencem aos seus donos.</span><span>Pix e cartões via Mercado Pago</span></div></footer>
+<footer class="store-footer"><div class="footer-top"><div><a class="footer-brand" href="#inicio">CABIDE<span>011</span></a><p>Roupas, tênis e bonés.</p></div><div><h3>Comprar</h3><a href="#catalogo">Todos os produtos</a><a href="/tenis/" data-seo-category="tenis">Tênis</a><a href="/camisetas/" data-seo-category="camisas">Camisetas</a><a href="#bones">Bonés</a></div><div><h3>Atendimento</h3><a href="#inicio" id="footerAjuda">Dúvidas frequentes</a><a href="#carrinho">Seu carrinho</a><button id="footerChat">Fale com o assistente</button></div></div><div class="footer-bottom"><span>Cabide 011</span><span>Revenda independente. As marcas citadas pertencem aos seus donos.</span><span>Pix e cartões via Mercado Pago</span></div></footer>
 <dialog id="nav"><div class="dialog-head"><h2>Explorar</h2><button id="xnav" aria-label="Fechar menu">×</button></div><div id="links"></div></dialog><dialog id="searchDialog"><div class="dialog-head"><h2>Encontre seu produto</h2><button id="searchClose" aria-label="Fechar busca">×</button></div><form id="searchForm"><label for="searchInput">O que você está procurando?</label><div class="search-field"><input id="searchInput" type="search" placeholder="Ex.: tênis branco, camiseta preta" maxlength="100"><button class="go" type="submit">Buscar</button></div></form><div id="searchSuggestions"></div></dialog><dialog id="productDialog"><div class="dialog-head"><h2>Detalhes do produto</h2><button id="productClose" aria-label="Fechar detalhes">×</button></div><div id="productDetails"></div></dialog><div id="storeToast" role="status" hidden></div>
 
 

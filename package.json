@@ -1,7 +1,14 @@
 {
   "name": "cabide011",
   "private": true,
-  "engines": { "node": ">=20" },
-  "scripts": { "catalogo": "node scripts/gerar-catalogo.js" },
-  "devDependencies": { "jsdom": "^24.1.0" }
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "catalogo": "node scripts/gerar-catalogo.js && npm run seo",
+    "seo": "node scripts/gerar-seo.js"
+  },
+  "devDependencies": {
+    "jsdom": "^24.1.0"
+  }
 }
